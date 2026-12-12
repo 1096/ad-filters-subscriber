@@ -1,7 +1,207 @@
 ! ADFS AdBlock easylist
-! Last Modified: 2026-12-11 02:16:33
-! Total Size: 1129287
+! Last Modified: 2026-12-12 02:15:59
+! Total Size: 1129815
 ! Homepage: https://github.com/Silentely/AdBlock-Acceleration/
+@@=mm_12852562_1778064_$domain=alimarket.tmall.com|www.taobao.com|www.tmall.com
+@@=mm_33231655_8000000_$domain=www.taobao.com
+@@||baidu.com/location/ip?$domain=dominos.com.cn|tanmizhi.com
+@@||google-analytics.com/analytics.js$domain=ebb.io|komica.org|lenovo.com.cn|linetv.tw|maminews.com.tw|support.amd.com
+@@||sohu.com/cityjson$domain=114shouji.com|51credit.com|dilidili.one|jdboshi.com|jialingmm.net|lcm88.com|mop.com|shouji.com.cn|skk.moe|yxdm.tv
+/[0-9]{1,2}\/[0-9]{5,6}\.js/$script,third-party
+\:[0-9]{4,5}\/sogou\/
+||i.gtimg.cn/ams-web/public/tangram-report/settings-android-qq-*-hotfix.json
+||qq.com/checktime
+||qzonestyle.gtimg.cn/qzone/phone/n/
+||qzonestyle.gtimg.cn/qzone/qzact^
+||api.chushou.tv/open/baidu^
+||cm.bilibili.com/cm/api/fees/wise
+||biquge.lu/xxgg/booknewll
+||youtube.com/pagead/
+xdean.cc##div.widget.widget_media_image
+||m.video.9ddm.com/api$replace=/banner_button//
+||m.video.9ddm.com/api/$replace=/banner_big//
+||app-api.smzdm.com/util/loading?
+||m.client.10010.com/mobileService/customer/accountListData.htm
+@@||browser.cloud.ucweb.com^
+||sv.baidu.com/liveserver/sys/sync
+/ad/sdkApi/api.php
+||apicloud.zol.com.cn/Events/Reserve_Show
+||api.wolong.tv/wolong/app/appConfig?
+||api.meijuniao.net^$replace=/fullScreen//
+||haxdu.org/hi18/guding
+||api.wolong.tv/wolong/ad^
+||banquansuoyou:banbendalao
+||app.bilibili.com/x/v2/view$replace=/{"pic".*?"stat".*?"new_card".*?}\,//
+/app_ads^
+@@||feed.mix.sina.com.cn^
+||enus.douyucdn.cn/venus/release/rn/checkPackage?
+/advertising^
+||api.zhuti.xiaomi.com/app/v9/uipages$replace=/adInfo//
+||api.meijuniao.net^$replace=/adUrl//
+||api.meijuniao.net^$replace=/vod_pic_slide//
+m.weathercn.com###gg_hfaw_1
+||img.gaoyong666.com/startup^
+||act.vip.iqiyi.com^
+||ecard.shenzhentong.com^
+||direct.wap.zol.com.cn^
+baidu.com##div.egg-bubble
+||api.weibo.cn/2/push/active?$replace=/(feed_redpacket|weibo_pic_banner|wbnote_infos|guest_fast_reg|loginconfig)//
+||api.weibo.cn/2/cardlist?$replace=/promotion//
+||api.weibo.cn/2/statuses/extend?
+baidu.com###page-copyright
+||frodo.douban.com/api/v2/erebor/feed_ad?
+||snssdk.com/api/ad^
+||snssdk.com/service/settings/v2/?$replace=/(bds_ad_settings|ad_webview_sdk_config)//
+||snssdk.com/bds/feed/stream/$replace=/ad_info//
+||zdmimg.com/collect^
+||subscription.iqiyi.com^
+||yhg28.xyz/templates/btbook/js/default.js
+||yhg28.xyz/js/tongji.js
+/AdBanner
+||api.midukanshu.com/config/getReaderSource
+||apiwz.midukanshu.com^
+||dlswbr.baidu.com^
+||app.market.xiaomi.com/apm/recommend/downloadmanagerV2?
+||app.market.xiaomi.com/apm/recommend/upgradepage?
+||app.market.xiaomi.com/apm/recommend/relatedapps?
+||m.video.9ddm.com/api/a3/splash?
+/ad-agent^
+||canxx.com/right.js
+myqqjd.com$$script[tag-content="mdpDeBlocker"]
+t66y.com$$script[tag-content="timerS"]
+||fanyi-app.baidu.com/transapp/api/jifengad?
+||shuquge.com/bookclick^
+||cnzz.mmstat.com^
+ruanyifeng.com$$script[tag-content="background"]
+||izuiyou.com/ad^
+manhuatai.com$$div[class="acgn-dynamic-content"]
+/getadvertise^
+||app.bilibili.com/x/v2/account/mine?$replace=/\{\"id\"\:424.*?\}//
+/\(com\?\d+/$third-party
+||cm.bilibili.com/admonitor^
+||m.yse1234.com/template/phone/imagess/sdfwef.js
+||yse1234.com/template/phone/imagess/p4.js^
+yse1234.com/template/phone/imagess/sdfwe.js
+||cmshow.qq.com/xydata/cmshowGamePlatform^
+||www.zddjq.com/adpos.json
+||sessions.bugsnag.com^
+||checkadblock.ru/banners^
+||baidu.com/article/ajax/relatefeed?
+||91mjw.com/wp-author/tga^
+||hivedata.com.cn/trace/*/ad^
+$$p[class="ReadAd"]
+||/adstats./
+$$div[class="ad_bottom"]
+$$div[class="ad_top"]
+||dgdg16.com/js/so/duilian.js^
+||a0.app.xiaomi.com^
+||ad-api.4pyun.com^
+||ad-cmp.hismarttv.com^
+||ad-download.hismarttv.com^
+||ad-files.4pyun.com^
+||ad-scope.com^
+||ad-sdk-config.youdao.com^
+||ad.12306.cn^
+||ad.51wnl.com^
+||ad.api.3g.youku.com^
+||ad.bn.netease.com^
+||ad.bwton.com^
+||ad.cctv.com^
+||ad.cyapi.cn^
+||ad.doubleclick.net^
+||ad.duoduo.link^
+||ad.gameley.com^
+||ad.hpplay.cn^
+||ad.iot.360.cn^
+||ad.jia.360.cn^
+||ad.life.360.cn^
+||ad.maoyan.com^
+||ad.partner.gifshow.com^
+||ad.player.baidu.com^
+||ad.qingting.fm^
+||ad.qq.com^
+||ad.richmob.cn^
+||ad.shenshiads.com^
+||ad.shunchangzhixing.com^
+||ad.toutiao.com^
+||ad.v3mh.com^
+||ad.winrar.com.cn^
+||ad.ximalaya.com^
+||ad.xunkids.com^
+||ad4.sina.com.cn^
+||adclick.g.doubleclick.net^
+||adexp.liftoff.io^
+||adm.funshion.com^
+||adm.zhangyuyidong.cn^
+||ads.95516.com^
+||ads.adfunlink.com^
+||ads.auctions.yahoo.com^
+||ads.cup.com.cn^
+||ads.finance.yahoo.com^
+||ads.google.cn^
+||ads.huan.tv^
+||ads.huantest.com^
+||ads.icloseli.cn^
+||ads.ishansong.com^
+||ads.pinterest.com^
+||ads.pubmatic.com^
+||ads.raidrive.com^
+||ads.servebom.com^
+||ads.service.kugou.com^
+||ads.v3mh.com^
+||ads.zhinengxiyifang.cn^
+||ads3-normal-hl.zijieapi.com^
+||ads5-normal-hl.zijieapi.com^
+||adserver.unityads.unity3d.com^
+||adservice.sigmob.cn^
+||adsmind.ugdtimg.com^
+||adtracker.adfunlink.com^
+||adtracker.medproad.com^
+||adv-api.shenshiads.com^
+||adx-bj-req.anythinktech.com^
+||adx-bj.anythinktech.com^
+||adx-cn.anythinktech.com^
+||adx-os.anythinktech.com^
+||adx-strategy-api-cn.statisticslinks.com^
+||adx.ads.heytapmobi.com^
+||adx.ads.oppomobile.com^
+||adx.anythinktech.com^
+||adx.tuia.cn^
+||adxserver.ad.cmvideo.cn^
+||agn.aty.sohu.com^
+||alog.umeng.com^
+||alogsus.umeng.com^
+||alogus.umeng.com^
+||analysis.yozocloud.cn^
+||analytics.adjust.cn^
+||analytics.pinterest.com^
+||analytics.rayjump.com^
+||analytics.woozooo.com^
+||api-access.pangolin-sdk-toutiao-b.com^
+||api-access.pangolin-sdk-toutiao.com^
+||api-htp.beizi.biz^
+||api.ad.xiaomi.com^
+||api.anythinktech.com^
+||api.aqyad.com^
+||api.e.kuaishou.com^
+||api.fu.xcultur.com^
+||api.htp.hubcloud.com.cn^
+||api.ssp.xcultur.com^
+||api.statsig.com^
+||api.yfanads.com^
+||aspect-upush.umeng.com^
+||auction.unityads.unity3d.com^
+||audid.umeng.com^
+||b1-data.ads.heytapmobi.com^
+||bdapi.ads.oppomobile.com^
+||beacons.gvt2.com^
+||bj.ad.track.66mobi.com^
+||c.bidtoolads.com^
+||c.evidon.com^
+||c.gj.qq.com^
+||c2.gdt.qq.com^
+||canvas-cdn.gdt.qq.com^
+||ccs.umeng.com^
 ||cdn-f.adsmoloco.com^
 ||cdn.aiclk.com^
 ||ck.ads.oppomobile.com^
@@ -7247,6 +7447,8 @@ pornhub.com,pornhub.org,pornhub.net##+js(set-constant, page_params.holiday_promo
 pornhub.com,pornhub.org,pornhub.net##+js(no-setTimeout-if, \x41\x64\x62\x6c\x6f\x63\x6b\x20\x66\x6f\x72\x20\x70\x6f\x72\x6e\x68\x75\x62)
 youporn.com##+js(remove-node-text, script, /window\.[\s\S]*?_zone_[\s\S]*?{"zone_id":/)
 @@://www.exoclick.com/ads.js|
+elisworld.tv###ewGate:style(display: none !important;)
+elisworld.tv##html.ewgt-lock, html.ewgt-lock body:style(overflow: auto !important;)
 autto.at##+js(no-setTimeout-if, alert, 200)
 fm-arena.com##body > script[id] ~ div:not([class])[id][style^="position: fixed;"][style*="opacity: 0; z-index:"]
 fm-arena.com##body > script[id] ~ div:not([class])[id][style="display: block;"]
@@ -7527,6 +7729,8 @@ sportsbite.org,sportsbite.*,sportsbite.lol##+js(prevent-fetch, /adsbygoogle|divo
 sportsbite.org,sportsbite.*#@#.ad_unit
 unicorn.asso.eu.org##+js(prevent-fetch, method:HEAD)
 unicorn.asso.eu.org##+js(set-constant, document.hidden, true)
+leeapk.com###lxsa-wrap:style(display: none !important;)
+leeapk.com##html, body:style(overflow: auto !important;)
 leeapk.com##+js(abort-current-script, EventTarget.prototype.addEventListener, lxsa-wrap)
 leeapk.com##+js(abort-current-script, document.cookie, lxsa-wrap)
 flacdownloader.com##+js(remove-node-text, script, baits)
@@ -7800,8 +8004,8 @@ vidnest.fun,vidnest.live,vidnest.io,pornhoarder.io##+js(abort-current-script, Ev
 vidnest.fun,vidnest.live,vidnest.io,pornhoarder.io##+js(remove-node-text, script, baitCheck)
 vidnest.fun,vidnest.live,vidnest.io,pornhoarder.io###adb-overlay
 ||ssl.p.jwpcdn.com/player/v/*/googima.js$script,3p,redirect-rule=noop.js
-vvaassjjav.xyz,fhjabs.com,gobsao8u.com,as9u7bgh9.com,g8w90qhngo.com,sugbaioug.com,gasobni.com,gaqghe.com,viderea.site,vidwara.*,vidwara.fit,vidwara.cc,vidarae.live,calyro.biz,vidmatrixa.com,vidchampions.com,vidavaca.cc,vindaz.shop,xca.cymru,vidara.to,vidara.so##+js(no-setTimeout-if, document.getElementsByTagName)
-vvaassjjav.xyz,fhjabs.com,gobsao8u.com,as9u7bgh9.com,g8w90qhngo.com,sugbaioug.com,gasobni.com,gaqghe.com,viderea.site,vidwara.*,vidwara.fit,vidwara.cc,vidarae.live,calyro.biz,vidmatrixa.com,vidchampions.com,vidavaca.cc,vindaz.shop,xca.cymru,vidara.to,vidara.so##+js(abort-current-script, document.createElement, onerror)
+goqbiqgfas.com,vvaassjjav.xyz,fhjabs.com,gobsao8u.com,as9u7bgh9.com,g8w90qhngo.com,sugbaioug.com,gasobni.com,gaqghe.com,viderea.site,vidwara.*,vidwara.fit,vidwara.cc,vidarae.live,calyro.biz,vidmatrixa.com,vidchampions.com,vidavaca.cc,vindaz.shop,xca.cymru,vidara.to,vidara.so##+js(no-setTimeout-if, document.getElementsByTagName)
+goqbiqgfas.com,vvaassjjav.xyz,fhjabs.com,gobsao8u.com,as9u7bgh9.com,g8w90qhngo.com,sugbaioug.com,gasobni.com,gaqghe.com,viderea.site,vidwara.*,vidwara.fit,vidwara.cc,vidarae.live,calyro.biz,vidmatrixa.com,vidchampions.com,vidavaca.cc,vindaz.shop,xca.cymru,vidara.to,vidara.so##+js(abort-current-script, document.createElement, onerror)
 talksport.com##+js(prevent-fetch, adsbygoogle)
 ||mynetok.com/check.json$domain=loverugbyleague.com|planetrugby.com
 ||ad.doubleclick.net/favicon.ico$image,redirect=32x32.png,domain=planetrugby.com|loverugbyleague.com
@@ -12947,6 +13151,8 @@ jagledam.com#@#.google-ads
 businessnovinite.bg###zora-banner
 fofmyanmar.com##div[style*="text-align: center;"] > a > img[style="width: 100%; height: auto"]
 fofmyanmar.com##center > a[rel="noopener noreferrer"] > img
+cenoteka.rs##div[data-ad-position]
+cenoteka.rs##div[class^="ResponsiveAd-module"]
 ||native.tportal.hr/black-friday/
 user.net.hr###net-product-gallery
 index.hr##div.js-carousel-campaign
@@ -16367,6 +16573,9 @@ delfi.lv##div[data-ad-placement]
 delfi.lv##div[id^="zave_"]
 delfi.lv##+js(set-constant, Adform, {})
 delfi.lv##section > div[style]:has(> span:contains(/^Реклама$|^Reklāma$/))
+||jonavoszinios.lt/catheter/detector.js^
+jonavoszinios.lt##aside[aria-label="Reklama"]
+jonavoszinios.lt##article > section:has(> div.ext-video > script[src^="https://video.onnetwork.tv/widget/"])
 kaunas.kasvyksta.lt###kasvyksta_lt_top
 kaunas.kasvyksta.lt##div.catheter-recovery-host:has(> .catheter-sponsored-card)
 kaunas.kasvyksta.lt##.raw-html-component--ad
@@ -22050,7 +22259,7 @@ sonixgvn.net##+js(addEventListener-defuser, PN_BEFORE_CREATE, ][)
 files.im##+js(json-prune, *, ppuClicks)
 strikeout.nu##+js(json-prune, *.*, *.clk)
 ontiva.com##+js(no-window-open-if)
-loritrainingstate.com,claireguessthousand.com,rebeccasciencestreet.com,nicholasbreakplan.com,benjaminreducecommunity.com,maryspecialwatch.com,brittanyaheadnew.com,charlessheimprove.com,richardquestionbuilding.com,timmaybealready.com,charlestoughrace.com,ianrequireadult.com,marissasharecareer.com,jessicaclearout.com,nlcosplay.com,jefferycontrolmodel.com,dianaavoidthey.com,lancewhosedifficult.com,lauradaydo.com,crystaltreatmenteast.com,hentaianimezone.com,cdn1.site,walterprettytheir.com,christopheruntilpoint.com,doujinantena.top,doujinantena.net,kimochi.info,sxyprn.net,sxyprn.com,mikaylaarealike.com,lukesitturn.com,jilliandescribecompany.com,kellywhatcould.com,johnalwayssame.com,mariatheserepublican.com,jonathansociallike.com,diananatureforeign.com,sarahnewspaperbeat.com,richardsignfish.com,jennifercertaindevelopment.com,nathanfromsubject.com,adrianmissionminute.com,kristiesoundsimply.com##+js(abort-current-script, WebAssembly, atob)
+juliaeachsomeone.com,claireguessthousand.com,rebeccasciencestreet.com,nicholasbreakplan.com,benjaminreducecommunity.com,maryspecialwatch.com,brittanyaheadnew.com,charlessheimprove.com,richardquestionbuilding.com,timmaybealready.com,charlestoughrace.com,ianrequireadult.com,marissasharecareer.com,jessicaclearout.com,nlcosplay.com,jefferycontrolmodel.com,dianaavoidthey.com,lancewhosedifficult.com,lauradaydo.com,crystaltreatmenteast.com,hentaianimezone.com,cdn1.site,walterprettytheir.com,christopheruntilpoint.com,doujinantena.top,doujinantena.net,kimochi.info,sxyprn.net,sxyprn.com,mikaylaarealike.com,lukesitturn.com,jilliandescribecompany.com,kellywhatcould.com,johnalwayssame.com,mariatheserepublican.com,jonathansociallike.com,diananatureforeign.com,sarahnewspaperbeat.com,richardsignfish.com,jennifercertaindevelopment.com,nathanfromsubject.com,adrianmissionminute.com,kristiesoundsimply.com##+js(abort-current-script, WebAssembly, atob)
 mysexgamer.com##+js(no-setTimeout-if, window.location.href = "/out.php")
 xpornzo.com##+js(abort-on-property-read, iamout)
 lesboluvin.com##+js(abort-on-property-read, iamout)
@@ -23673,6 +23882,13 @@ gearspace.com,gleaks.pro,vi-control.net,nullforums.net,landyzone.co.uk,nullcave.
 $subdocument,3p,denyallow=disqus.com,domain=love4u.net
 $image,3p,denyallow=googleapis.com,domain=vipbox1.org
 ||linksconsole.com/ad-system/
+komonews.com##div[class^="UserCommenting_commentingAd"]
+||flystream.net/api/ads/
+instasaver.io##.w-full > div.mt-2:has(> div.py-2 > div.flex > ins.adsbygoogle)
+elisworld.tv##.ew-ad
+||vivarium.cx/t.js
+||fapgoat.com/static/js/live.js
+fapgoat.com##a[href="https://fapgoat.com/live/"]
 hooporn.com##+js(addEventListener-defuser, click, window[_0x)
 tvguide.com##div[data-testid="listings-ad-row"]
 fapgoat.com##.col-asside > .asside-thumb[data-live]
@@ -24635,6 +24851,7 @@ redscores.com##.rs-ad-slot
 ||redscores.com/images/bns/
 ||redscores.com/slot/render/
 supercarblondie.com##.inarticle-ad
+supercarblondie.com##.flex-col > div.flex:has(> div.Ad-sidebar)
 vidara.to,vidara.so##div.mx-auto > div.relative:has(> span.tracking-wide)
 msn.com##div[id^="rightRailAds"]
 hltv.org##.colCon > div > aside > a[href^="/out2/"]
@@ -25247,6 +25464,7 @@ www.google.com###center_col > #gevUs > #topstuff:has(> div[class] > div[class] >
 pv-magazine.com##.pvmagazine-advert-group
 pv-magazine.com##.advert-block__container
 /^https:\/\/[a-z0-9]+\.[a-z0-9]+\.cfd\/\?[a-z]+=[a-zA-Z0-9+/=:_-]+$/$3p,all,match-case
+||xyz^$3p,popup,domain=multiup.io
 ||cfd^$3p,popup,domain=multiup.io
 thestar.com.my##.smg55-brandbar-link
 kotaku.com##.bluesky-embed
@@ -26928,7 +27146,7 @@ forum.ragezone.com##.block-body > header.message-attribution:has(> .listInline  
 forum.ragezone.com##.block-body > header.message-attribution + article:has(.samItem > a[rel="sponsored"])
 forum.ragezone.com##.pre-footer--container > .pre-footer--column:has(> .pre-footer--content > .pre-footer--links > a[target="blank"])
 aitoolsdirectory.com##.sv-viewer__about
-mbjremix.com,vbnmx.online##.floating-ads-container
+djpunjab2.in,mbjremix.com,vbnmx.online##.floating-ads-container
 pornwithtext.com##.multi-ad
 tnaflix.com##.pause-overlay
 offerup.com##div[data-testid="BannerInHouseAd"]
@@ -45071,7 +45289,7 @@ mangafire.to,myflixer.is,myflixerz.nl##+js(set-cookie, __pf, 1)
 instagram.com##+js(json-prune, data.xdt_injected_story_units.ad_media_items)
 ||instagram.com/api/v*/injected_story_units/
 instagram.com##main > div div[style*="flex-direction: column;"] > article > div:has(span:contains(/(Sponsored|Gesponsert|Sponsorlu|Sponsorowane|Ispoonsara godhameera|Geborg|Bersponsor|Ditaja|Disponsori|Giisponsoran|Sponzorováno|Sponsoreret|Publicidad|May Sponsor|Sponsorisée|Oipytyvôva|Ɗaukar Nayin|Sponzorirano|Uterwa inkunga|Sponsorizzato|Imedhaminiwa|Hirdetés|Misy Mpiantoka|Gesponsord|Sponset|Patrocinado|Patrocinado|Sponsorizat|Sponzorované|Sponsoroitu|Sponsrat|Được tài trợ|Χορηγούμενη|Спонсорирано|Спонзорирано|Ивээн тэтгэсэн|Реклама|Спонзорисано|במימון|سپانسرڈ|دارای پشتیبانی مالی|ስፖንሰር የተደረገ|प्रायोजित|ተደረገ|प|प्रायोजित|স্পনসর্ড|ਪ੍ਰਯੋਜਿਤ|પ્રાયોજિત|ପ୍ରାୟୋଜିତ|செய்யப்பட்ட செய்யப்பட்ட|చేయబడినది చేయబడినది|ಪ್ರಾಯೋಜಿಸಲಾಗಿದೆ|ചെയ്‌തത് ചെയ്‌തത്|ලද ලද ලද|สนับสนุน สนับสนุน รับ สนับสนุน สนับสนุน|ကြော်ငြာ ကြော်ငြာ|ឧបត្ថម្ភ ឧបត្ថម្ភ ឧបត្ថម្ភ|광고|贊助|内容 内容|贊助|告 告|広告|സ്‌പോൺസർ ചെയ്‌തത്)/)):style(height: 1px !important; visibility: hidden !important;)
-instagram.com##main > div > div > div[style*="flex-direction: column;"] > div:has(span:contains(/(Sponsored|Gesponsert|Sponsorlu|Sponsorowane|Ispoonsara godhameera|Geborg|Bersponsor|Ditaja|Disponsori|Giisponsoran|Sponzorováno|Sponsoreret|Publicidad|May Sponsor|Sponsorisée|Oipytyvôva|Ɗaukar Nayin|Sponzorirano|Uterwa inkunga|Sponsorizzato|Imedhaminiwa|Hirdetés|Misy Mpiantoka|Gesponsord|Sponset|Patrocinado|Patrocinado|Sponsorizat|Sponzorované|Sponsoroitu|Sponsrat|Được tài trợ|Χορηγούμενη|Спонсорирано|Спонзорирано|Ивээн тэтгэсэн|Реклама|Спонзорисано|במימון|سپانسرڈ|دارای پشتیبانی مالی|ስፖንሰር የተደረገ|प्रायोजित|ተደረገ|प|प्रायोजित|স্পনসর্ড|ਪ੍ਰਯੋਜਿਤ|પ્રાયોજિત|ପ୍ରାୟୋଜିତ|செய்யப்பட்ட செய்யப்பட்ட|చేయబడినది చేయబడినది|ಪ್ರಾಯೋಜಿಸಲಾಗಿದೆ|ചെയ്‌തത് ചെയ്‌തത്|ලද ලද ලද|สนับสนุน สนับสนุน รับ สนับสนุน สนับสนุน|ကြော်ငြာ ကြော်ငြာ|ឧបត្ថម្ភ ឧបត្ថម្ភ ឧបត្ថម្ភ|광고|贊助|内容 内容|贊助|告 告|広告|സ്‌പോൺസർ ചെയ്‌തത്)/)):style(visibility: hidden !important;)
+instagram.com##main > div > div > div[style*="flex-direction: column;"] > div:has(span:contains(/(Sponsored|Gesponsert|Sponsorlu|Sponsorowane|Ispoonsara godhameera|Geborg|Bersponsor|Ditaja|Disponsori|Giisponsoran|Sponzorováno|Sponsoreret|Publicidad|May Sponsor|Sponsorisée|Oipytyvôva|Ɗaukar Nayin|Sponzorirano|Uterwa inkunga|Sponsorizzato|Imedhaminiwa|Hirdetés|Misy Mpiantoka|Gesponsord|Sponset|Patrocinado|Patrocinado|Sponsorizat|Sponzorované|Sponsoroitu|Sponsrat|Được tài trợ|Χορηγούμενη|Спонсорирано|Спонзорирано|Ивээн тэтгэсэн|Реклама|Спонзорисано|במימון|سپانسرڈ|دارای پشتیبانی مالی|ስፖንሰር የተደረገ|प्रायोजित|ተደረገ|प|प्रायोजित|স্পনসর্ড|ਪ੍ਰਯੋਜਿਤ|પ્રાયોજિત|ପ୍ରାୟୋଜିତ|செய்யப்பட்ட செய்யப்பட்ட|చేయబడినది చేయబడినది|ಪ್ರಾಯೋಜಿಸಲಾಗಿದೆ|ചെയ്‌തത് ചെയ്‌തത്|ලද ලද ලද|สนั��สนุน สนับสนุน รับ สนับสนุน สนับสนุน|ကြော်ငြာ ကြော်ငြာ|ឧបត្ថម្ភ ឧបត្ថម្ភ ឧបត្ថម្ភ|광고|贊助|内容 内容|贊助|告 告|広告|സ്‌പോൺസർ ചെയ്‌തത്)/)):style(visibility: hidden !important;)
 instagram.com##article:has(> div[style*="display: none !important;"]:only-child):style(padding-bottom: 0px !important; border-bottom: none !important; border: none !important;)
 upfilesgo.com,upplinks.net,upfion.com,upfiles.app,upfiles-urls.com,falpus.com,fooak.com##+js(no-window-open-if)
 upfilesgo.com,upplinks.net,upfion.com,upfiles.app,upfiles-urls.com,falpus.com,fooak.com##+js(set-constant, shouldOpenPopUp, false)
@@ -45599,9 +45817,10 @@ forbes.com##.moreon-ad
 forbes.com##div[class^="fbs-ad--"]
 forbes.com##.channel--ad
 /^https:\/\/[a-z-]{5,13}\.[a-z]{2,7}\/[a-z0-9]{1,20}\?[A-Za-z0-9]{15,26}=(?=.*[A-Z])[A-Za-z0-9%]{35,2000}$/$xhr,3p,match-case
+/suurl5.php$xhr,3p,redirect=noop.txt
 /^https:\/\/hitcast\.st\/[a-zA-Z0-9]{8}\.js$/$script,match-case,domain=hitcast.st
 /adcash-auto.js|$domain=trend48.st|trend48.*|trendy48.online|trendy48.*
-/api/*$script,~3p,domain=mapple.*|mapple.fun|lightflix.app|mappl.tv
+/api/*$script,~3p,domain=mapple.*|mapple.fun|lightflix.app|mappl.tv|vivarium.st|vivarium.*
 /^https:\/\/www\.locopelis\.com\/[a-z0-9]{6}\.js$/$script,match-case
 /^https:\/\/vidzy\.org\/[a-z0-9]{8}\.js$/$script,match-case
 /^https:\/\/anime\.uniquestream\.net\/[a-z0-9]{8}\.js$/$script,match-case
@@ -48747,6 +48966,7 @@ kliuki.bg###container > div[style="float:left;"] > div[style]
 /ad-scroll.js$script
 /ad-server.$~script
 /ad-shield/e/*
+/ad-shiele/e/*
 /ad.cgi?$~xhr
 /ad.css?$stylesheet
 /ad.html?$~xhr
@@ -50017,10 +50237,8 @@ azclick.jp,tubefilter.com#@##topAd
 analogplanet.com,hifichoice.com,hifinews.com,homecinemachoice.com,shutterbug.com,soundandvision.com,stereophile.com#@##topbannerad
 gamingcools.com#@#.Adsense
 flightview.com#@#.ad-160-600
-job.inshokuten.com,netmile.co.jp#@#.ad-area:not(.text-ad)
 kincho.co.jp,niji-gazo.com,videosad.net#@#.ad-block
 ikkaku.net#@#.ad-bottom
-job.inshokuten.com,sexgr.net,webbtelescope.org,websaver.ca#@#.ad-box:not(#ad-banner):not(:empty)
 dbook.docomo.ne.jp,dmagazine.docomo.ne.jp#@#.ad-button
 livedoorblogstyle.jp#@#.ad-center
 newegg.com#@#.ad-click
@@ -50296,19 +50514,17 @@ spoilertv.com#@##adsensewide
 lagruyere.ch#@##adv-top
 embed.wcostream.com#@#.ad-unit
 browsershots.org#@#.advert_area
-||2oznbwwxbwxlhb8o2tzizevu6uffxuvrp6948b.cfd^
-||4strokemedia.com^
-||captureinsolenceexamine.com^
-||clo1p7jd.xyz^
 ||demand.supply^$script
 ||fl.corniercuffed.qpon^
-||jooiqfoclhybf.online^
-||lotsparasol.com^
+||julianoalvaroz12.com^
 ||macro.adnami.io^
-||nvizqbnlvfrfr.site^
+||maneyroger.cyou^
 ||paid.outbrain.com^
 ||record.betzillopartners.com^
 ||record.thepokiespartners.com^
+||separationsufferinguptown.com^
+||stoopeddigestaggregation.com^
+||valuethemarkets.info^
 ||wpnrtnmrewunrtok.xyz^
 ||0i0i0i0.com^$document
 ||1asb.com^$document
@@ -59225,7 +59441,7 @@ kijiji.ca##.adChoices-804693302
 economist.com##.adComponent_advert__kPVUI
 economictimes.indiatimes.com,forums.sufficientvelocity.com,isp.netscape.com,m.economictimes.com,someecards.com,trailspace.com,wabetainfo.com##.adContainer
 etymonline.com##.adContainer--6CVz1
-graziadaily.co.uk##.adContainer--inline
+empireonline.com,graziadaily.co.uk##.adContainer--inline
 cbc.ca##.adContainer-F11hw
 hellomagazine.com##.adContainerClass_acvudum
 clashofstats.com##.adContainer_Y58xc
@@ -59502,8 +59718,8 @@ defenseone.com##.advert-placeholder
 stylist.co.uk##.advert-slot
 farminguk.com##.advert-word
 who-called.co.uk##.advertLeftBig
+empireonline.com,graziadaily.co.uk##.advertWrapper-module-scss-module__d8UN5a__billboard
 puzzleshq.com##.advertWrapper_adContainer__RxpbP
-empireonline.com,graziadaily.co.uk##.advertWrapper_billboard__npTvz
 m.thewire.in##.advert_text1
 momjunction.com,stylecraze.com##.advertinside
 freeaddresscheck.com,freecallerlookup.com,freecarrierlookup.com,freeemailvalidator.com,freeiplookup.com,freephonevalidator.com,kpopping.com,zimbabwesituation.com##.advertise
@@ -59666,6 +59882,7 @@ purewow.com##.article-in-content-ad
 aerotime.aero##.article-leaderboard
 squaremile.com##.article-leaderboard-wrapper
 scoop.co.nz##.article-left-box
+empireonline.com,graziadaily.co.uk##.article-module-scss-module__5a0vDq__billboard
 spectator.com.au##.article-promo
 newmobility.com##.article-sidebar--sponsored
 iai.tv##.article-sidebar-adimage
@@ -59679,9 +59896,7 @@ therecord.media##.article__adunit
 accessonline.com##.article__content__desktop_banner
 seafoodsource.com##.article__in-article-ad
 financemagnates.com##.article__mpu-banner
-empireonline.com##.article_adContainer--filled__vtAYe
 graziadaily.co.uk,livefortheoutdoors.com,puzzleshq.com##.article_adContainer__qr_Hd
-empireonline.com##.article_billboard__X_edx
 ubergizmo.com##.article_card_promoted
 indiatimes.com##.article_first_ad
 wikiwand.com##.article_footerStickyAd__wvdui
@@ -66377,7 +66592,7 @@ linkedin.com##[componentkey*="MAIN_FEED_RELEVANCE"] > [data-display-contents]:co
 linkedin.com##[componentkey*="MAIN_FEED_RELEVANCE"]> div[role="listitem"] > [data-display-contents]:contains(/Anzeige|Sponsored|Promoted|Dipromosikan|Propagováno|Promoveret|Gesponsert|Promocionado|促銷內容|Post sponsorisé|프로모션|Post sponsorizzato|广告|プロモーション|Treść promowana|Patrocinado|Promovat|Продвигается|Marknadsfört|Nai-promote|ได้รับการโปรโมท|Öne çıkarılan içerik|Gepromoot|الترويج/)
 linkedin.com##div.feed-shared-update-v2:has(span.update-components-actor__description:contains(/Anzeige|Sponsored|Promoted|Dipromosikan|Propagováno|Promoveret|Gesponsert|Promocionado|促銷內容|Post sponsorisé|프로모션|Post sponsorizzato|广告|プロモーション|Treść promowana|Patrocinado|Promovat|Продвигается|Marknadsfört|Nai-promote|ได้รับการโปรโมท|Öne çıkarılan içerik|Gepromoot|الترويج/))
 linkedin.com##div.feed-shared-update-v2:has(span.update-components-actor__sub-description--tla:contains(/Anzeige|Sponsored|Promoted|Dipromosikan|Propagováno|Promoveret|Gesponsert|Promocionado|促銷內容|Post sponsorisé|프로모션|Post sponsorizzato|广告|プロモーション|Treść promowana|Patrocinado|Promovat|Продвигается|Marknadsfört|Nai-promote|ได้รับการโปรโมท|Öne çıkarılan içerik|Gepromoot|الترويج/))
-linkedin.com##div.feed-shared-update-v2:has(span.update-components-actor__sub-description:contains(/Anzeige|Sponsored|Promoted|Dipromosikan|Propagováno|Promoveret|Gesponsert|Promocionado|促銷內容|Post sponsorisé|프로모션|Post sponsorizzato|广告|プロモーション|Treść promowana|Patrocinado|Promovat|Продвигается|Marknadsfört|Nai-promote|ได้รับการโปรโมท|Öne çıkarılan içerik|Gepromoot|الترويج/))
+linkedin.com##div.feed-shared-update-v2:has(span.update-components-actor__sub-description:contains(/Anzeige|Sponsored|Promoted|Dipromosikan|Propagováno|Promoveret|Gesponsert|Promocionado|促銷內容|Post sponsorisé|프로모션|Post sponsorizzato|广告|プロモーション|Treść promowana|Patrocinado|Promovat|Продвигает��я|Marknadsfört|Nai-promote|ได้รับการโปรโมท|Öne çıkarılan içerik|Gepromoot|الترويج/))
 linkedin.com##div[data-testid="mainFeed"] > div[data-display-contents="true"]:has(p:contains(/Anzeige|Sponsored|Promoted|Dipromosikan|Propagováno|Promoveret|Gesponsert|Promocionado|促銷內容|Post sponsorisé|프로모션|Post sponsorizzato|广告|プロモーション|Treść promowana|Patrocinado|Promovat|Продвигается|Marknadsfört|Nai-promote|ได้รับการโปรโมท|Öne çıkarılan içerik|Gepromoot|الترويج/))
 livpost.co.uk##.kg-cta-link-accent:contains(SPONSORED)
 loblaws.ca##[data-testid="product-grid"]>div:contains(Sponsored)
@@ -68746,7 +68961,6 @@ gamcore.com##li.d-md-block > a[rel]
 ||kiesta.net^$3p
 ||veta.naver.com^
 ||hybird.rayjump.com^
-||prebid-cache*.ifunny.co^
 ||im.ov.yahoo.co.jp^
 ||hb.rayjump.com^
 ||amanad.adtdp.com^
@@ -69396,7 +69610,7 @@ m.facebook.com##div[data-status-bar-color] > div[data-mcomponent="MContainer"] >
 m.facebook.com##div[data-status-bar-color] > div[data-mcomponent="MContainer"] > div[data-mcomponent="MContainer"][style*="display: none !important;"]:not([data-actual-height="26"]) + div[data-mcomponent="MContainer"]:not([data-actual-height="2"]):not([data-actual-height="1"]) + div[data-mcomponent="MContainer"]:not([data-actual-height="2"]) + div[data-mcomponent="MContainer"]:not([data-actual-height="2"]) + div[data-mcomponent="MContainer"]:not([data-actual-height="2"]):not([data-actual-height="65"]):not([data-actual-height="64"])
 m.facebook.com##div[data-status-bar-color] > div[data-mcomponent="MContainer"] > div[data-mcomponent="MContainer"][style*="display: none !important;"]:not([data-actual-height="26"]) + div[data-mcomponent="MContainer"]:not([data-actual-height="2"]):not([data-actual-height="1"]) + div[data-mcomponent="MContainer"]:not([data-actual-height="2"]) + div[data-mcomponent="MContainer"]:not([data-actual-height="2"]) + div[data-mcomponent="MContainer"]:not([data-actual-height="2"]):not([data-actual-height="65"]):not([data-actual-height="64"]) + div[data-mcomponent="MContainer"]:not([data-actual-height="2"]):not([data-actual-height="65"]):not([data-actual-height="64"])
 m.facebook.com##div[data-status-bar-color] > div[data-mcomponent="MContainer"] > div[data-mcomponent="MContainer"][style*="display: none !important;"]:not([data-actual-height="26"]) + div[data-mcomponent="MContainer"]:not([data-actual-height="2"]):not([data-actual-height="1"]) + div[data-mcomponent="MContainer"]:not([data-actual-height="2"]) + div[data-mcomponent="MContainer"]:not([data-actual-height="2"]) + div[data-mcomponent="MContainer"]:not([data-actual-height="2"]):not([data-actual-height="65"]):not([data-actual-height="64"]) + div[data-mcomponent="MContainer"]:not([data-actual-height="2"]):not([data-actual-height="65"]):not([data-actual-height="64"]) + div[data-mcomponent="MContainer"][data-actual-height="58"]
-facebook.com##div[data-type="vscroller"] div[data-tracking-duration-id]:has(> div[data-focusable="true"] div[data-mcomponent*="TextArea"] .native-text > span:contains(/(^Ad|Sponsored|Gesponsert|Sponsorlu|Sponsorowane|Ispoonsara godhameera|Geborg|Bersponsor|Ditaja|Disponsori|Giisponsoran|Sponzorováno|Sponsoreret|Publicidad|May Sponsor|Sponsorisée|Oipytyvôva|Ɗaukar Nayin|Sponzorirano|Uterwa inkunga|Sponsorizzato|Imedhaminiwa|Hirdetés|Misy Mpiantoka|Gesponsord|Sponset|Patrocinado|Patrocinado|Sponsorizat|Sponzorované|Sponsoroitu|Sponsrat|Được tài trợ|Χορηγούμενη|Спонсорирано|Спонзо��ирано|Ивээн тэтгэсэн|Реклама|Спонзорисано|במימון|سپانسرڈ|دارای پشتیبانی مالی|ስፖንሰር የተደረገ|प्रायोजित|ተደረገ|प|प्रायोजित|স্পনসর্ড|ਪ੍ਰਯੋਜਿਤ|પ્રાયોજિત|ପ୍ରାୟୋଜିତ|செய்யப்பட்ட செய்யப்பட்ட|చేయబడినది చేయబడినది|ಪ್ರಾಯೋಜಿಸಲಾಗಿದೆ|ചെയ്‌തത് ചെയ്‌തത്|ලද ලද ලද|สนับสนุน สนับสนุน รับ สนับสนุน สนับสนุน|ကြော်ငြာ ကြော်ငြာ|ឧបត្ថម្ភ ឧបត្ថម្ភ ឧបត្ថម្ភ|광고|贊助|赞助内容|広告|സ്‌പോൺസർ ചെയ്‌തത്)/)):style(position: absolute !important; left: -3000px !important;)
+facebook.com##div[data-type="vscroller"] div[data-tracking-duration-id]:has(> div[data-focusable="true"] div[data-mcomponent*="TextArea"] .native-text > span:contains(/(^Ad|Sponsored|Gesponsert|Sponsorlu|Sponsorowane|Ispoonsara godhameera|Geborg|Bersponsor|Ditaja|Disponsori|Giisponsoran|Sponzorováno|Sponsoreret|Publicidad|May Sponsor|Sponsorisée|Oipytyvôva|Ɗaukar Nayin|Sponzorirano|Uterwa inkunga|Sponsorizzato|Imedhaminiwa|Hirdetés|Misy Mpiantoka|Gesponsord|Sponset|Patrocinado|Patrocinado|Sponsorizat|Sponzorované|Sponsoroitu|Sponsrat|Được tài trợ|Χορηγούμενη|Спонсорирано|Спонзорирано|Ивээн тэтгэсэн|Реклама|Спонзорисано|במימון|سپانسرڈ|دارای پشتیبانی مالی|ስፖንሰር የተደረገ|प्रायोजित|ተደረገ|प|प्रायोजित|স্পনসর্ড|ਪ੍ਰਯੋਜਿਤ|પ્રાયોજિત|ପ୍ରାୟୋଜିତ|செய்யப்பட்ட செய்யப்பட்ட|చేయబడినది చేయబడినది|ಪ್ರಾಯೋಜಿಸಲಾಗಿದೆ|ചെയ്‌തത് ചെയ്‌തത്|ලද ලද ලද|สนับสนุน สนับสนุน รับ สนับสนุน สนับสนุน|ကြော်ငြာ ကြော်ငြာ|ឧបត្ថម្ភ ឧបត្ថម្ភ ឧបត្ថម្ភ|광고|贊助|赞助内容|広告|സ്‌പോൺസർ ചെയ്‌തത്)/)):style(position: absolute !important; left: -3000px !important;)
 m.facebook.com##:matches-path(/search/top) div[data-mcomponent="MContainer"]:has(> .intersection-observer:first-child + div[data-mcomponent="MContainer"] + div[data-mcomponent="MContainer"][style*="display: none !important;"]:not([data-actual-height="26"]) + div[data-mcomponent="MContainer"]:not([data-actual-height="2"]) + div[data-mcomponent="MContainer"] + div[data-mcomponent="MContainer"]:not([data-actual-height="2"]) + div[data-mcomponent="MContainer"]:not([data-actual-height="2"]):not([data-actual-height="65"]):last-child)
 m.facebook.com##:matches-path(/search/top) div[data-mcomponent="MContainer"] > div[data-mcomponent="MContainer"][style*="display: none !important;"]:not([data-actual-height="26"]) + div[data-mcomponent="MContainer"]:not([data-actual-height="2"])
 m.facebook.com##:matches-path(/search/top) div[data-mcomponent="MContainer"] > div[data-mcomponent="MContainer"][style*="display: none !important;"]:not([data-actual-height="26"]) + div[data-mcomponent="MContainer"]:not([data-actual-height="2"]) + div[data-mcomponent="MContainer"]
@@ -69413,6 +69627,8 @@ hotosena.com,kurukura.jp,nobico.php.co.jp,healthyplace.com,qlife.jp,wiki.yjsnpi.
 chip.de,gamesworld.de,fnn.jp##.Ad
 medipalette.lotte.co.jp,genxy-net.com,m.price.com.hk,otakuma.net,nikkan-gendai.com,m.hellporno.com,topics.smt.docomo.ne.jp,rank-king.jp,kun.uz,m.lenta.ru,m.aydin24haber.com,m.xcum.com,m.alphaporno.com,m.yourlust.com,m.3movs.com,m.sexu.com##body .banner
 sp.manga.nicovideo.jp##div[style^="--ads-width:"]
+muchohentai.com###content > div.type-post > div[style="display: inline-block !important;"]:remove()
+||muchohentai.com/spicy-box.gif
 ilan.gov.tr##.banner-top-mobile
 naughtyrabbits.com##iframe[data-src^="//tsyndicate.com/"]
 fapgoat.com##.fgb-ticket
@@ -75919,6 +76135,7 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ~diary.ru##a[href^="http://www.liveinternet.ru/stat/"]
 ~yandex.by,~yandex.com,~yandex.kz,~yandex.ru##a[href^="https://metrika.yandex.ru/stat/"]
 ||i.snssdk.com^$domain=~i.snssdk.com
+||events.easyterra.com^
 ||adcanvas.com^$3p
 ||download.gameanalytics.com^
 ||api.rudderstack.com^
@@ -76031,6 +76248,7 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||mediameter.by^$3p
 ||leadinfo.net^$3p
 ||lordoftheentertainingostriches.com^$3p
+||starkgame.zijieapi.com^
 ||pa-cd.com^$3p
 ||cdn.gpmdata.ru^$3p
 ||adtrace.ai^$3p
@@ -78684,7 +78902,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||inrecsys.popin.cc^
 ||artfut.com^$redirect=noop.txt,important,image,media,subdocument,stylesheet,script,xhr,other
 ||affilbox.cz^$3p
-||partner.klecepropsy.cz^
 ||vgwort.de^$3p
 ||pl02.owen.prolitteris.ch^
 ||1und1.met.vgwort.de^
@@ -78805,25 +79022,32 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||acweb.clog.jp^$3p
 ||ad.kddi-fs.com^
 ||data.adobedc.net^$3p
+||b.miretirement.com^
 ||metrics.looksmart.com^
 ||metrics.multiview.com^
-||t-s.informationaboutcancer.com^
+||metrics.tyrashow.wb.com^
+||smetrics.dallasmidwest.com^
 ||data.email.tangerine.ca^
 ||mbox3.offermatica.com^
 ||mbox3e.offermatica.com^
 ||mbox4e.offermatica.com^
 ||mbox6.offermatica.com^
-||smetrics.money.ca^
-||ssc.nickelodeon.se^
 ||metrics.reedbusiness.net^
+||metrics.scottrade.com^
+||smetrics.apmexpo.com^
+||somni.cn.saxobank.com^
+||srepdata.wlbz2.com^
 ||target.microsoft.com^
 ||atinternet.com^$3p
 ||xiti.com^$3p
 ||commandersact.com^$3p
+||knhtqq.tpmn.kr^
+||kuusay.yalispor.com.tr^
 ||trkpzz.interworksmedia.co.kr^
+||uvjjqd.franssen-loisirs.fr^
+||xolebe.footway.se^
 ||dataunlocker.com^$3p
 ||cl3ywestv3b5.ru.themoneytizer.com^
-||ilzzb.retrofete.com^
 ||ensighten.com^$3p
 ||analytics.ensighten.com^
 ||data.privacy.ensighten.com^
@@ -78838,7 +79062,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||dila.ent.et-gv.fr^
 ||etracker.com^$3p
 ||goatcounter.com^$3p
-||stats.beyondthesprawl.com^
 ||daraz.com^$3p
 ||-084-gls-223-www-9-k-0brasil.net.daraz.com^
 ||-access-logs-1.net.daraz.com^
@@ -78870,6 +79093,7 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||pool5.ioam.de^
 ||track.st.dbfocus.jp^
 ||1to1dialogue.thunderhead.com^
+||videos.personneltoday.com^
 ||sw.broadcom.com^
 ||trck.bestonlinecasino.club^
 ||two.betterdomino.com^
@@ -78877,22 +79101,21 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||load.gtm.hurra.com^
 ||load.sgtm.reseller.bannerheld.de^
 ||load.sgtm.tennis-point.de^
-||load.ss.mahucode.ro^
-||metrics.qeedo.de^
-||sgtm.blacktools.ro^
-||srv.4endurance.hr^
-||abc.vaijanbdfashion.com^
-||dat.puissante.co^
-||domain-vlad.stape.dev^
+||sst.etehnika.ba^
+||em1.linlandet-vollen.no^
+||gtm.rreng.com.br^
+||load.e.estrelagames.com^
+||load.server.ferryola.com^
 ||load.sgtm.joga.dk^
 ||load.sst.colemanfurniture.com^
 ||metrics.ezmob.com^
-||nd.bagsqueen.store^
+||nsst.nioteas.com^
 ||sgtm.richads.com^
-||sst.expressoroastery.com^
-||sst.straightlineperformance.com^
+||sgtm.thepuzzlefeeder.com^
+||stape.bauerfeind.com.br^
 ||stape.clickguard.com^
 ||stape.matsato.com^
+||stape.tamaraalmeida.net.br^
 ||webtrekk.com^$3p
 ||webtrekk-asia.net^$3p
 ||webtrekk-us.net^$3p
@@ -78900,7 +79123,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||webtrekk.net^$3p
 ||d1udjti6mtxz9q.cloudfront.net^$3p
 ||tags.news.com.au^$~script
-||c.ad-mv.de^
 ||load.ss.altafitgymclub.com^
 ||tk3.keodinh.net^
 ||servt.ergadx.com^
@@ -156042,216 +156264,3 @@ email.doodoo.lol$image
 email.doody.wecorooter.com$image
 email.doola.ai$image
 email.dooleyandassociates.com$image
-email.doonedeal.com$image
-email.dooneyspub.email.getbento.com$image
-email.doopho.com$image
-email.doopic.com$image
-email.doorbrite-ltd.co.uk$image
-email.doorclosersusa.com$image
-email.doordash.com$image
-email.doordashmillion.com$image
-email.doordepot-email.leadlab-ai.com$image
-email.doorguard.logicked.com$image
-email.doorleyagency.com$image
-email.doormotion.ie$image
-email.doornhein.personeelbv.com$image
-email.doors.sunfinitypower.com$image
-email.doorsclub.ro$image
-email.doorwiringharnesssettlement.com$image
-email.dopapers.com$image
-email.dope.dopemarketing.com$image
-email.dopeseo.agency$image
-email.dopeseo.support$image
-email.dopesnow.com$image
-email.dophei.de$image
-email.dopp.localhomeslist.com$image
-email.doppiadifesa.it$image
-email.doqpriorat.cat$image
-email.dor.honorandremember.org$image
-email.dor.sc.gov$image
-email.dora.doraboussias.com$image
-email.dorado.mrjoy.com.ec$image
-email.doradus.playmetrics.com$image
-email.doral-llc.com$image
-email.doralwes.playmetrics.com$image
-email.doravn.id.vn$image
-email.dorchesterschoolorg.myenotice.com$image
-email.doreafamilie-muenzenberg.pflegekraft-bewerbung.de$image
-email.doreafamilie-stade.pflegekraft-bewerbung.de$image
-email.doreafamilie.muenzenberg.pflegekraft-bewerbung.de$image
-email.dorfbote.ch$image
-email.dorian.flowstacklabshq.com$image
-email.dorianheran.fr$image
-email.dorianquinnrlt.com$image
-email.doridurbin.com$image
-email.dorightbusinesssolutions.com$image
-email.dorina.com$image
-email.dorint.com$image
-email.doriritohappydays.com$image
-email.doris.talentbenchstrength.com$image
-email.dorissanchez.fmvlistings.com$image
-email.doritosf1win.com.au$image
-email.doritosketchup.ca$image
-email.dorkbox.com$image
-email.dormerstanhope.com.au$image
-email.dormio.com$image
-email.dormroommovers.com$image
-email.dornailbarestero.hayven.biz$image
-email.dorot.org$image
-email.dorotheelalisse.com$image
-email.dorpsgarage.nl$image
-email.dorsetcapital.com.br$image
-email.dorsetchambertraining.co.uk$image
-email.dorsetrealty.com$image
-email.dorsetthyundai.com$image
-email.dorseyalston.com$image
-email.dorsiafinance.com$image
-email.dortasconstruction.com$image
-email.dorted.email.zency.dk$image
-email.dorthysierra.com$image
-email.dos.outgoing.oberd.com$image
-email.doseofher.com$image
-email.doseoftechservices.com$image
-email.dosespot.com$image
-email.doshermanas.bambuquiroschool.es$image
-email.dosocial.com$image
-email.dossier-media.net$image
-email.dossier.nl.legal$image
-email.dossiers.collectpro.be$image
-email.dossiers.creditreform.nl$image
-email.dossiers.deleeuwjuristen.nl$image
-email.dossiers.faircollect.nl$image
-email.dossiers.ntabalcore.nl$image
-email.dossiers.opmaatincasso.nl$image
-email.dostow.com$image
-email.dot-comply.com$image
-email.dot-net.it$image
-email.dot.ddshomeservices.com$image
-email.dot.nm.gov$image
-email.dotartisan.com$image
-email.dotclhaccount.us$image
-email.dotclhquery.us$image
-email.dotcom.qc.ca$image
-email.dotcompliancegroup.com$image
-email.dotconsortiumcenter.com$image
-email.dotconsortiumcenter.us$image
-email.dotdotdash.com$image
-email.dotdotdot.chat$image
-email.dotfinance.co.uk$image
-email.dothank12alus.myenotice.com$image
-email.dotink.org$image
-email.dotlink.solutory.com$image
-email.dotmanaged.eu$image
-email.dotmart.net$image
-email.dotmkt.com.br$image
-email.dotmvrnotice.us$image
-email.dotmvrorder.us$image
-email.dotmvrreports.com$image
-email.dotmvrreports.us$image
-email.dotnetcomputers.com$image
-email.dotp.us$image
-email.dotproperty.com.ph$image
-email.dotreminders.com$image
-email.dotrsttraining.us$image
-email.dots.polkadotpowerhouse.com$image
-email.dotsrentals.com$image
-email.dotswan.com$image
-email.dotties100milehouse.com$image
-email.dotyknocy.com$image
-email.douaisis.com$image
-email.doubl.ee$image
-email.double-edge-axes.sportscarnival.com$image
-email.double.bay.theyardgym.com$image
-email.double.serviceautopilot.com$image
-email.double11.com$image
-email.doubleeagleinsurance.com$image
-email.doublejtransport.com$image
-email.doublel.ie$image
-email.doubleodetail.com$image
-email.doublespeak.chat$image
-email.doublevision.trytoku.com$image
-email.doublevpartners.com$image
-email.doublexdigital.com$image
-email.doubleyouramazonsales.com$image
-email.doubtit.goirenic.com$image
-email.doucemainsnails.hayven.me$image
-email.doucetfinancialgroup.com$image
-email.doug.answertoday.ai$image
-email.doug.computer$image
-email.doug.vendita.ai$image
-email.doughertyinsurance.com$image
-email.doughnuts.staging.akillionai.com$image
-email.dougiebell.onlinecoaching.io$image
-email.douglas.dsonlinehub.com$image
-email.douglasesdk12orus.myenotice.com$image
-email.douglaspeacock.biz$image
-email.douglassagency.com$image
-email.douglasschultz.nettcardsus.com$image
-email.douglasscolony.com$image
-email.douglasspainting.propaintquote.com$image
-email.douglasssubaru.purecarstam.com$image
-email.douglasville.codeninjas.cc$image
-email.dougslynnwoodmazda.car-deals.net$image
-email.dougslynnwoodmazda.responderdesk.com$image
-email.dougthwaites.co.nz$image
-email.doukaparis.com$image
-email.doukissanomikou.com$image
-email.doulaeasy.com$image
-email.doutormultas.com.br$image
-email.douyee.com.my$image
-email.douyee.com.sg$image
-email.dovana.adf.lt$image
-email.dovana.dipasaulis.lt$image
-email.dovanusala.lt$image
-email.dovedental.dcrm.io$image
-email.doveflightai.com$image
-email.dover.k12.nh.us$image
-email.dover.mosquitoauthoritymail.com$image
-email.dover.mosquitomail.net$image
-email.dover.spasurgedigital.com$image
-email.dover.trysyntronia.com$image
-email.doverpriorydental.com$image
-email.doverps.com$image
-email.dovolenka.sme.sk$image
-email.dowling.playmetrics.com$image
-email.downanddirtyk-9.com$image
-email.downeastinsurance.com$image
-email.downeastpowersports.car-deals.net$image
-email.downeastproperties.com$image
-email.downersdental.claimmyconfidentsmile.com$image
-email.downey.playmetrics.com$image
-email.downey.thejoint.promo$image
-email.downeycarcarecenter.us$image
-email.downeymortgagelender.com$image
-email.downeythrivemail.com$image
-email.downingedtechconsulting.com$image
-email.downingtax.com$image
-email.downingtown-dental-studio.com$image
-email.downloads.altaeffectproductions.com$image
-email.downsmediaco.com$image
-email.downstreamemail.smg.com$image
-email.downstreammarketing.org$image
-email.downstreamventures.com$image
-email.downtown.irontribefitness.com$image
-email.downtown.lasvegashears.com$image
-email.downtown.liftbrandinfo.org$image
-email.downtowndeli.org$image
-email.downtowndentalct.createbeautifulsmile.com$image
-email.downtowndentalctclinic.createyourbeautifulsmile.com$image
-email.downtownhyundai-mail.drivethrivewin.com$image
-email.downtownlamovers.com$image
-email.downtownlosangeles.f45teamtraining.com$image
-email.downtownmiami.theyardgym.com$image
-email.downtowntoyota.com.au$image
-email.downunderrun.nl$image
-email.dowsingandreynolds.com$image
-email.doxasistemas.com$image
-email.doxinvestmentsllc.org$image
-email.doyc.choirgenius.com$image
-email.doyle-ogden.com$image
-email.doyogawithme.com$image
-email.dp.elmetatemexicanrestaurants.com$image
-email.dp.heatxtreme.com$image
-email.dp.ioncapsolutions.com$image
-email.dp.metropolisny.com$image
-email.dp.noradacapital.com$image
