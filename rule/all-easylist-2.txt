@@ -1,7 +1,288 @@
 ! ADFS AdBlock easylist
-! Last Modified: 2026-12-13 02:16:44
-! Total Size: 1135284
+! Last Modified: 2026-12-14 02:17:24
+! Total Size: 1134692
 ! Homepage: https://github.com/Silentely/AdBlock-Acceleration/
+||soshuw.com/ui/bootstrap/base_
+||stat.api.4399.com/crossdomain.xml
+||storyren.com/images/dl
+||storyren.com/imgg/
+||suning.cn/uimg/cms/img/156758599903524618.jpg
+||taipwl.com/yingshidaquan/popwin.js
+||taoziba.com/a*.js
+||tiimg.com^*.gif
+||torrentkitty.*/images/vpn
+||torrentkitty.*/js/jquery.bpopup.
+||w3school.com.cn/ggk/
+||w3school.com.cn/sp/
+||w3school.com.cn/tg/
+||webkaka.com/a/*-1100x50.
+||whinfo.net.cn/js/fly_right.js
+||wrltxt.com/hello/
+||wyb128.com/js/pc/
+||xigua15.net/runtime/ajs/
+||xxdy8.cn/template/Datll/aaaa/
+||yingshidaquan.cc/Templet/js/
+||you85.*/ling/
+||you85.com/cy2/
+||youth.cn^*.html$subdocument,~third-party
+||youth.cn^*.php$subdocument,~third-party
+||yxdm.tv/js/*_
+||yxdm.tv/js/gad.js
+||yzpsb.com/1.js
+||yzpsb.com/js/system.js
+jiaodong.net###FixedLeft
+jiaodong.net###FixedRight
+jishujd.com,xiaokuangyl.com###ShouYe_ShangBu > .themeauthor > table:first-child
+70bt.cn###ShowAD
+jisuxz.com###\32 345float
+renrenfabu.com###\39 1banner
+90oo.com,jc001.cn,p9.com.tw,price.com.hk,vipbuluo.com,xinhuanet.com,ylnet.com.cn###ad1
+chongbuluo.com,lzep.cn###add
+vip-free.com###adpic
+dm530.net,it168.com###adv
+nnfcxx.com###adv_3
+shurua.com###advbox
+18avhub.com,18avtube.com,adultwefong.com,aicoin.net.cn,avmimi.com,fsdpp.cn,mm-cg.com,mse.360.cn,sports.qq.com,suopao.org,ting56.com,txzqw.me,youxi.baidu.com###banner
+mse.360.cn###banner0
+ballbar.cc,mse.360.cn###banner2
+mse.360.cn###banner_2
+1kkk.com,dm5.com,dm5.hk,sfacg.com###beitou
+vzhuan.cn###box
+cangku.in,galacg.me,moneyweekly.com.tw###carousel-example-generic
+qihoo.com###content_bottom_gg
+qihoo.com###content_bottom_left_gg
+qihoo.com###content_top_gg
+qihoo.com###countdown1111
+1fzdao.com###datu1
+0562.cc,114shouji.com,1xlala.com,528500.com,52jscn.com,5378cc.com,5imx.com,99nets.me,bansha.com,bbs.52life.cc,chcj.com,cm868.com,cnyw.net,cqfishing.net,discuzlab.com,hh010.com,im286.net,kugz.com,ld0766.com,luanren.com,mahoupao.com,qilanxiaozhu.net,qinzhou8.com,sh419.net,suizhoushi.com,txahz.com,wishct.com,xsool.com,ybvv.com,ytshe.com###diy1
+1fzdao.com###diy123
+cbber.com,you85.com###diy2
+cbber.com,qilanxiaozhu.net,xiaot.com###diy_chart
+storyren.com###diyfastposttop
+0517w.com,1xlala.com,365kl.net,3qled.com,52ch.net,bbs.qbaobei.com,chinafix.com,cnyw.net,cqsq.com,gz0668.com,mahoupao.com,mcncc.com,qilindao.com,xsool.com###diynavtop
+zol.com.cn###downloader_main
+bejson.com###dua
+yzpsb.com###fc_foot
+torrentkitty.app,torrentkitty.tv###fixedbanner
+rrys2019.com###float_ad
+fulibus.net,wuzuowei.net###focusslide
+downcc.com,pc6.com,zdfans.com###gaosuxiazai
+dilidili.one,zdzdm.com###gg
+pythontab.com###head-bottom
+bejson.com###headmedia
+rznews.cn###img
+520cc.cc,jav777.cc,yocoolnet.in###inplayer
+letv.com###j-bottomBanner
+cs.com.cn,cssqt.com,qinbing.cn,sonimei.cn###leftDiv
+ifeng.com###leftdl
+ly6080.com###loginInfo > a
+avtb6677.com###menu-main-content > li:nth-child(n+5)
+jspoo.com###module2748
+rrys2019.com###output > li > a:not([href*="/resource/"])
+rrys2019.com###output > li > a:not([href*="/resource/"]) + h2
+ahgame.com,china.com.cn,dandanzan.com,netbardh.com,pangzi.ca,twoeggz.com###pop
+2dfan.com###popadv-container
+cqsq.com###read_0 + a[target="_blank"]
+ifeng.com###redbox
+cs.com.cn,cssqt.com,qiannao.com,qinbing.cn,sonimei.cn###rightDiv
+ifeng.com###rightdl
+360-bo.com###selectpd
+paipai.fm###sideForum + div
+qiuquan.cc###sidebar .aligncenter
+5izyw.com###sidebar > .box-b:first-child
+oneinstack.com###sidebar > .widget:last-child
+jobbole.com###sidebar > .widget_text:first-child
+renrenfabu.com###sj-btn
+keke.la###slide:first-child
+sogou.com###sogou_vr_10000901_0 > div[style="display:block;"]
+downbank.cn###speed-download
+webkaka.com###tdMidPic
+ilvruan.com###text-11
+ilvruan.com###text-12
+moe-acg.cc,tumutanzi.com###text-3
+paipai.fm###the-logo + .fr
+xunleige.com###weizhi-a
+storyren.com###xydlleft
+storyren.com###xydlright
+crsky.com##.Adown_dli
+fx110.com##.Adv_1
+qiuyi.cn##.Advertisement
+52fzwg.com,79tao.com,hqol.cn,mcncc.com,sunwy.org,twunbbs.com,wnflb.com,wnflb66.com##.GzList
+meijutt.com##.a960_index
+jdbbs.com##.a_h
+ifeng.com##.acPicBox
+cangku.in,cangku.moe,enjoymore.fun,got001.com,iwan.baidu.com,qq.com,qtv.com.cn,xinhuanet.com,zol.com.cn##.ad-box
+newtalk.tw,toolfk.com##.ad-container
+baidu.com,ifeng.com##.ad-list
+zol.com.cn##.ad-soft-box
+c114.com.cn,chddh.com,china.com.cn,qingdaonews.com,sj998.com##.ad2
+stheadline.com,yinyuetai.com##.ad_w300
+114la.com,78dm.net,chinairn.com,dav01.com,qzwb.com,silver.org.cn,solidot.org,ylmf.com##.adv
+yxdm.tv##.adv0
+kdhome.net,yxdm.tv##.adv2
+kdhome.net,xinhuanet.com,yxdm.tv##.adv3
+autohome.com.cn,loveshang.com##.advbox
+ce.cn,chinabidding.com.cn,eastmoney.com,ieforex.com,laod.cn,xywy.com,zhujiceping.com##.advert
+jszbug.com##.alert-danger
+acgking.com##.asst
+0du123.com,24en.com,3gsc.com.cn,591hx.com,5g0a.com,acgnx.se,aguitar.cn,btzx2017.com,e0514.com,eastmoney.com,guitarchina.com,gz0668.com,hk.on.cc,iciba.com,iguaji.com,iqiyi.com,jia360.com,joy.cn,kdnet.net,kumi.cn,manyuancs8.xyz,newnet.cc,rain2.top,tiboo.cn,toocle.com,wallstreetcn.com,xingkbjm.com,xizi.com,zgfznews.com,zyue.com##.banner
+jinse.com##.banner1200_new
+jrj.com.cn##.bg2424
+tvsou.com##.border-btn[style^="height:"]
+kt51.com##.bottom_fixed
+zdfans.com##.btn + .btn
+qihoo.com##.car-ercode
+btring.com##.card[target="_blank"]
+hboav.com##.close_box
+it1352.com##.container-fluid > .hidden-sm:nth-child(-n+2)
+pc0359.cn##.dl-down
+pc0359.cn##.dl-ico:nth-child(-n+7)
+188soft.com##.download
+pc0359.cn,pc6.com,ucbug.com##.downnow
+cr173.com,downcc.com##.downnowgaosu
+jinbaozy.com##.dtk-fixed-ads
+lyreader.com##.fixnewUser
+taoyizhu.com##.float-banner
+rrys2019.com##.float_middel_ad_bk
+onlinedown.net##.gaosu
+1kkk.com,40407.com,5068.com,88148.com,chazidian.com,china.com,cnwnews.com,elecfans.com,ghjie.com,iask.ca,ifeng.com,iqilu.com,jj59.com,juqingba.cn,qzwb.com,sina.com.cn,tianya.cn,zsnews.cn##.gg
+bilibili.com##.gg-window > .operate-card
+antpedia.com,chinamedevice.cn,lcxw.cn,msdn.hk,xinhuanet.com##.gg1
+skinme.cc,ts.cn,xinhuanet.com##.gg2
+ruian.com##.gg_780
+laixoo.com,zhumengwl.com##.git_banner
+ddooo.com##.gsbtn
+ddooo.com##.gsbtn1
+pcsoft.com.cn##.gsxz
+adreep.cn,baoliny.com,gasaq.com,hgitv.com,ifooday.cn,nen.com.cn,rznews.cn##.guanggao
+9553.com##.high-down
+orsoon.com##.high-downs
+orsoon.com##.hongbao
+yzpsb.com##.hy-details-qrcode
+1avlang.com,avlang.com,avlang13.info##.index-info > .tac
+cqsq.com,jisuxz.com,jmnews.com.cn##.index_banner
+jin10.com##.jin-declaration[class*="_b"]
+jin10.com##.jin-declaration[class*="_h"]
+jin10.com##.jin-jgg
+jin10.com##.jin-jgg_d
+jin10.com##.jin-jgg_j
+jin10.com##.jin-showbox
+jin10.com##.jin-wdgg
+jin10.com##.jin-wdgg + .jin-timeline
+jin10.com##.jin-wdgg_h
+rrys2019.com##.key-result > li > a[href*=".taobao.com"]
+jin10.com##.l-main_body > .jin-timeline > div[class*=" "]
+jin10.com##.l-main_body ~ .jin-timeline
+jin10.com##.l-main_wrap > .jin-timeline > div:not(.jin-declaration):not(.jin-qq-cooperation)
+p4vip.com##.leaveNavInfo
+bejson.com##.left.validate + div
+ilvruan.com##.lvs-single-header
+moe123.net##.m-inner2[style="height: 160px;"]
+zhicheng.com##.mad_bt
+zol.com.cn##.member-button-yellow
+moonbt.com##.money_all
+cqsq.com##.mumucms_index_tlad
+maplestage.com##.nav-left-module__info-wrapper___35CLR
+zhicheng.com##.newa2
+qihoo.com##.newsitem[data-rawurl*=".youcai8888.com/"]
+66huacai.com##.orange
+avsuggest.com##.overlay
+ifeng.com##.pao_ad_02
+ifeng.com##.pao_ad_03
+ifeng.com##.pao_mid
+ifeng.com##.pao_mid_02
+jobbole.com##.post-adds + .textwidget
+sanv.org##.post-left
+ifeng.com##.pullClient
+or123.top##.qfe_wrapper > div > a[href^="http"]:not([href*="or123."])
+tvsou.com##.recommend-img
+jianshen8.com##.sidebar > a
+ifeng.com##.slide_popo_modal
+pdflibr.com##.sms-content-ad
+northnews.cn##.sponsor02
+ifeng.com##.swiper-bottom
+5g0a.com##.sy_tj
+1024li.com##.t[style="margin-top:8px"]
+526bt.com,eroacg.com,laod.cn,ninpang.com,xiaohutuwb.com,zhujiceping.com##.tg-site
+dlemm.cn##.themead
+40407.com,qudong.com,xitong8.com,xt700.com##.top_banner
+ifeng.com##.top_carousel
+52pili.com,7060.la,bimibimi.tv##.tuiguang
+ofweek.com##.ui-slider
+carrotchou.blog,landiannews.com,xingkbjm.com##.widget_media_image
+landiannews.com##.widget_metaslider_widget
+paipai.fm##.wrapbg
+cr173.com##.xiazaiqi
+pc0359.cn##.xx_yd
+pc0359.cn##.xx_yd2
+cosxcos.org##.xxabc
+pc0359.cn##.yinsu_yd
+fx168.com##.yy_guangao
+qizuang.com##.zb_footer_box1
+qizuang.com##.zb_footer_box_little
+ifeng.com##.zhenxuan
+ifeng.com##[id^="cl"]
+ddooo.com##[onclick*="soft.ddooo."]
+lyreader.com##[onclick^="loadDownloadAPP"]
+duodada.com##[style^="width: 100%; height: auto; position: fixed;"]
+boke112.com,techweb.com.cn##a[href*=".aliyun.com"]
+cnbeta.com##a[href*=".ctyun."]
+dapenti.com,douyu.com,iqiyi.com,jinti.com,v.qq.com##a[href*=".jd.com"]
+torrentkitty.app,torrentkitty.tv##a[href*=".nordvpn.net/"]
+ifeng.com##a[href*=".sm.cn"]
+52movieba.com,acglala.net,ainuody.com,awaker.cn,cangku.in,ccav1.com,cdsoso.me,cgown.com,cn163.net,cosersuki.org,epinv.com,eroacg.com,galacg.me,gmgard.com,haochi123.com,hcomic.in,hexieshe.cn,hexieshe.com,hexieshe.xyz,hggard.com,hmghmg.com,hmog.me,htcui.com,huan.moe,idanmu.at,jiecao123.com,jitapu.com,jiyingw.net,jobbole.com,kisssub.org,languang.co,liuli.pw,moe-acg.cc,moe-acg.us,mydrivers.com,nxing.cn,oyksoft.com,rijutv.com,souxue8.com,speedtest.cn,toutiao.com,tucao.one,vpansou.com,xxshe.info,xxshe.xyz,youku.com##a[href*=".taobao.com"]
+acgdoge.net,chinalawedu.com,douyu.com,gmgard.com,hggard.com,iqiyi.com,jinti.com,youku.com##a[href*=".tmall.com"]
+ifkdy.com##a[href*=".yhm11.com"]
+bejson.com##a[href*="aliyun"]
+ifeng.com##a[href*="popoxiu.com"]
+ifeng.com##a[href*="popoxiu.com"] + h3
+ifeng.com##a[href*="popoxiu.com"] + h3 + p
+kukudm.com##a[href="/exit/exit.htm"] > img[src="/images/d.gif"]
+bejson.com##a[href="/tolayui.php"]
+bejson.com##a[href="http://www.bejson.com/apidoc/jquery/"] ~ a
+bejson.com##a[href="http://www.bejson.com/apidoc/jquery/"] ~ p
+bejson.com##a[href="http://www.bejson.com/ui/tuchuang/"] ~ a[style]
+wandhi.com##a[href="http://www1.huizhek.com"]
+jishujd.com##a[href^="http"]:not([href*=".jishujd."]) > img[src^="/upload/1/"]
+xiaoheizy.com##a[href^="http"]:not([href*="xiaoheizy.com"]) > img
+jcrb.com##a[href^="http://www.abchina.com/"]
+shufazidian.com##a[href^="https://weidian.com/"]
+360-bo.com##a[name="thegg"]
+5g0a.com##a[onclick*="banner"]
+moonbt.com##div[class="box mb"] > a
+zol.com.cn##div[class^="box-top-xiaza"]
+orsoon.com##div[class^="down-sect"]
+makepolo.com,mycar168.com,mysteel.com,pchome.net,qz828.com##div[id^="ad"]
+doyo.cn,keleyi.com,lgmi.com##div[id^="gg"]
+fx110.com##div[id^="ghz"]
+ddrk.me##div[id^="zmda"]
+dfpan.com##div[style*="img.com/"]
+pythontab.com##div[style="margin-bottom: 4px;"]
+tucao.one##div[style="margin:auto;margin-top:0px;width:964px;height:105px;"]
+ref.so##div[style="overflow:hidden; height:auto; width:1002px; margin:0 auto;  "]
+0573ren.com##div[style="width:1000px; margin:10px auto; background:#F8F8F8"]
+pc0359.cn##div[style^="width:301px;height:250px;"]
+nicemoe.com##img[src*=".sinaimg."][style="width:100%;margin-top:0px;"]
+chcj.com,pt80.net##img[width="960"]
+news.lyd.com.cn##script + table[width="300"] > tbody > tr:first-child > td > table[width="300"]
+zol.com.cn##span[class^="down-dxlt"]
+soft7788.com##span[style="float:left;width:100%;height:30px;"]
+power.baidu.com,zhidao.baidu.com##style[id^="s-m"] + div[id^="m"]
+jdbbs.com##table[cellspacing="5"][bordercolor="#9dbedd"]
+520cc.cc,520cc.me,5278.cc#@#.a_cn
+pdflibr.com#@#.ad-center
+liumingye.cn#@#.ad-column
+digitalocean.com#@#.ad-content
+macwk.com,poedb.tw#@#.adBanner
+liumingye.cn#@#.adsTest
+alotof.software,android-doc.com,apk.tw,battlecats-db.com,chtoen.com,dizhishengcheng.com,doitwell.tw,epinv.com,ff14angler.com,fxpan.com,haoweichi.com,moa.tw,numberempire.com,playok.com,shenfendaquan.com,tingfm.com#@#.adsbygoogle
+liumingye.cn#@#.advText
+360-bo.com#@#.rightad
+bee.coupons,blogspot.com,blogspot.hk,blogspot.jp,blogspot.tw,comic.tw,jasonblog.tw#@#.vertical-ads
+@@.png#$domain=9zvip.net|club.tgfcer.com|coolinet.com|d1-dm.com
+@@/ad_file/*$domain=pxmart.com.tw
+@@/ads_new/*$domain=morefood.com
+@@/advertisement/*$domain=ininin.com|midea.com|muyingzhijia.com
 @@/advertisement_ads_$domain=pdawiki.com|tahua.net
 @@/adview_pic_$domain=2hanju.com|laimanhua.com|lingjike.com|mahua.com|meiyouad.com|mh160.com|reh.tw|silisili.me|xiaoz.me|ykit.cn|zgpingshu.com
 @@/fingerprint2.$domain=nfmovies.com
@@ -7167,7 +7448,7 @@ exeygo.com,exe-links.com##+js(no-setTimeout-if, checkAdblockUser)
 @@||exeygo.com^$generichide
 exeygo.com##+js(prevent-fetch, method:HEAD)
 softwaresolutionshere.com,freevpshere.com#@##leaderboard.ad
-softwaresolutionshere.com,freevpshere.com#@#.ad-placeholder:not(#filter_ads_by_classname):not(#detect_ad_empire):not(#detect):not(.adsbox)
+softwaresolutionshere.com,freevpshere.com#@#.ad-placeholder:not(#detect, #detect_ad_empire, #filter_ads_by_classname, .adsbox)
 ckk.ai,xpshort.com#@#.ad-BANNER
 biolink.webtena.com,lite.liiingo.com##+js(no-setTimeout-if, ad_blocker_detector_modal)
 /wp-content/uploads/*/*.js$domain=xiaomitools.com|sciotocountydailynews.com|muratisbilir.com.tr|smarteranalyst.com|money-sense.club|legendas.dev|ggwptech.com|ultimate-catch.eu|xingkbjm.com|avoiderrors.com|v2rayssr.com|embetronicx.com|haberpop.com|wotcheatmods.com|grafixfather.com|amirantivirus.com|modernvalueinvesting.de|omglyrics.com|kindleku.com|onurcici.com|variatkowo.pl|lauxanh.org|robloxscripts.com|filmboxoffice.web.id|satcesc.com|stilearte.it|gidabilinci.com|plugintorrent.com|pinsystem.co.uk|trgamestudio.com|terrarium.com.pl|turreta.com|elevatortoday.com|canalbpv.com|thesimarchitect.com|desktophut.com|hackinformer.com|bookflare.org|earmilk.com|chimicamo.org|otobelgesel.com|ad4msan.win|mediasobytiya.com|airlive.net|civetta.tv|gamesmagnet.net|gktoday.in|jkmk.net|jppinto.com|learncpponline.com|scat.gold|veezie.st|labkom.co.id
@@ -7564,6 +7845,7 @@ pornhub.com,pornhub.org,pornhub.net##+js(set-constant, page_params.holiday_promo
 pornhub.com,pornhub.org,pornhub.net##+js(no-setTimeout-if, \x41\x64\x62\x6c\x6f\x63\x6b\x20\x66\x6f\x72\x20\x70\x6f\x72\x6e\x68\x75\x62)
 youporn.com##+js(remove-node-text, script, /window\.[\s\S]*?_zone_[\s\S]*?{"zone_id":/)
 @@://www.exoclick.com/ads.js|
+luplaylu.com##+js(remove-node-text, script, showADBOverlay)
 elisworld.tv###ewGate:style(display: none !important;)
 elisworld.tv##html.ewgt-lock, html.ewgt-lock body:style(overflow: auto !important;)
 autto.at##+js(no-setTimeout-if, alert, 200)
@@ -7713,7 +7995,7 @@ uploadcloud.pro###container > div[id]:has(> div[class][style^="z-index: 999999; 
 up-4ever.net##+js(abort-on-property-write, __u4AbInit)
 ||cdn.jsdelivr.net/gh/The-3Labs-Team/js-anti-adblock@main/dist/antiAdBlocker.min.ob.js
 lineup11.net##+js(no-setTimeout-if, offsetHeight===0)
-minecraft-heads.com#@#.ad-placeholder:not(#filter_ads_by_classname):not(#detect_ad_empire):not(#detect):not(.adsbox)
+minecraft-heads.com#@#.ad-placeholder:not(#detect, #detect_ad_empire, #filter_ads_by_classname, .adsbox)
 @@||walftech.com^$generichide
 walftech.com##+js(no-window-open-if, _blank, 1)
 walftech.com##+js(no-setTimeout-if, window.getComputedStyle)
@@ -8528,12 +8810,10 @@ porn4f.org##+js(prevent-fetch, adsbygoogle)
 ipacrack.com##+js(prevent-fetch, thaudray.com)
 scimagoir.com,scimagojr.com##+js(addEventListener-defuser, load, msg_adblock_title)
 weshare.is,skycall.online##+js(prevent-fetch, pagead2.googlesyndication.com)
-myfxbook.com#@#.ad-box:not(#ad-banner):not(:empty)
 myfxbook.com#@#a[href^="https://pubads.g.doubleclick.net/"]
 myfxbook.com##+js(no-setTimeout-if, 0===!this.#ns())
 mediafire.com#@#.ad_unit
 mediafire.com##+js(set-constant, google_tag_manager, false)
-rimworldbase.com#@#.ad-box:not(#ad-banner):not(:empty)
 rimworldbase.com##+js(no-setTimeout-if, hasAdblock())
 worldmak.com##+js(remove-node-text, script, detectAdBlock)
 datanaukri.com,moviemaniak.com##+js(abort-on-stack-trace, Array.prototype.includes, adblockTrigger)
@@ -8683,7 +8963,7 @@ reverse-dictionary.virock.org##+js(set-constant, adsbygoogle, [])
 ludwig-van.com###ad_blocker
 ludwig-van.com#@##sidebar_ads
 getpaidtowritearticle.com##+js(prevent-fetch, pagead2.googlesyndication.com)
-ebay.*#@#.ad-placeholder:not(#filter_ads_by_classname):not(#detect_ad_empire):not(#detect):not(.adsbox)
+ebay.*#@#.ad-placeholder:not(#detect, #detect_ad_empire, #filter_ads_by_classname, .adsbox)
 ebay.*###gh-bulletin-det[style*="height:1px"]:style(display: block !important;)
 @@||static.doubleclick.net/instream/ad_status.js$domain=3dzip.org
 @@||s.nitropay.com/ads-437.js$domain=wago.io
@@ -9039,7 +9319,6 @@ dsharer.com##+js(set-constant, showada, true)
 @@||drivemoe.com/-ads-banner.js
 drivemoe.com##+js(set-constant, showada, true)
 holiholic.com##+js(abort-on-property-read, initBlocked)
-snay.io#@#.ad-box:not(#ad-banner):not(:empty)
 snay.io##+js(no-setInterval-if, hasAdBlock)
 vectr.com##+js(no-setTimeout-if, showAdBlockDialog)
 @@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$domain=copyseeker.net
@@ -9222,7 +9501,7 @@ techedubyte.com#@#[data-ad-width]
 techedubyte.com#@#[data-ad-module]
 techedubyte.com#@#[data-ad-manager-id]
 techedubyte.com#@#.ad-slot
-techedubyte.com#@#.ad-placeholder:not(#filter_ads_by_classname):not(#detect_ad_empire):not(#detect):not(.adsbox)
+techedubyte.com#@#.ad-placeholder:not(#detect, #detect_ad_empire, #filter_ads_by_classname, .adsbox)
 techedubyte.com##.adsbygoogle.Ad-Container.sidebar-ad.ad-slot.ad.ads.doubleclick.ad-placement.ad-placeholder.adbadge.BannerAd.adsbox:style(display: block !important;)
 @@||filelions.*/js/boxad.js
 @@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$domain=technorozen.com
@@ -9374,7 +9653,6 @@ free-sms-receive.com##+js(no-setTimeout-if, adb-mask, 1000)
 appnee.com##+js(abort-current-script, document.getElementById, alert)
 heavy.com###fp-popup-modal
 heavy.com##+js(prevent-fetch, pagead2.googlesyndication.com)
-participation.dtect.io#@#.ad-box:not(#ad-banner):not(:empty)
 codingbeautydev.com###ez-content-blocker-container
 codingbeautydev.com##+js(set-constant, ezDetectAardvark, noopFunc)
 mcafee-com.com##+js(abort-current-script, document.createElement, adsBlocked)
@@ -9474,7 +9752,7 @@ bedfix.wurstclient.net#@#ins.adsbygoogle[data-ad-slot]
 bedfix.wurstclient.net##ins[data-ad-client^="ca-pub-"]:remove()
 ||mycoding.id/assets/seosecret/seosecretidnblockads.js
 ytstv.me,ytstvmovies.*##+js(abort-current-script, document.createElement, adsbygoogle.js)
-globalnews.ca#@#.ad-placeholder:not(#filter_ads_by_classname):not(#detect_ad_empire):not(#detect):not(.adsbox)
+globalnews.ca#@#.ad-placeholder:not(#detect, #detect_ad_empire, #filter_ads_by_classname, .adsbox)
 @@||tvfreak.cz/*/pubfig.min.js
 thequint.com##.textads.banner-ads.banner_ads.ad-unit.ad-zone.ad-space.adsbox:style(display: block !important;)
 javgg.net,javgg.co#@##AD_160
@@ -9958,7 +10236,6 @@ fastssh.com##+js(prevent-fetch, /pagead2\.googlesyndication\.com|www3\.doublecli
 @@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$xhr,domain=fastssh.com
 ||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$xhr,redirect=googlesyndication_adsbygoogle.js,domain=fastssh.com,important,script
 @@||fastssh.com/dfp.min.js
-fastssh.com#@#.ad-box:not(#ad-banner):not(:empty)
 fastssh.com#@#.ad-wrapper
 ||ad-delivery.net/px.gif?$image,redirect=1x1.gif,domain=explorecams.com,important
 @@||ad-delivery.net/px.gif?$domain=explorecams.com
@@ -10066,7 +10343,6 @@ opentunnel.net#@#.textad
 opentunnel.net##body .textad:style(display: block !important;)
 opentunnel.net##+js(no-xhr-if, ad.plus)
 howdy.id##+js(prevent-fetch, /www3\.doubleclick\.net|pagead2\.googlesyndication\.com/)
-howdy.id#@#.ad-box:not(#ad-banner):not(:empty)
 howdy.id#@#.ad-wrapper
 supercloudsms.com###adb-mask
 @@||pagead2.googlesyndication.com/pagead/*?fcd=true$domain=adshnk.com
@@ -10078,7 +10354,6 @@ kpopjams.com###add-blocker-wrapper
 modshost.net###wrapfabtest:style(height: 1px !important; display: block !important;)
 gpudrops.com##+js(prevent-fetch, pagead2.googlesyndication.com)
 ||woiden.id/dist/js/red.js
-woiden.id#@#.ad-box:not(#ad-banner):not(:empty)
 woiden.id#@#.ad-wrapper
 zeroupload.com###superadblocker
 zeroupload.com##body > center[id]:has(> p:contains(Disable Your ad blocker)):remove()
@@ -10828,7 +11103,7 @@ hideandseek.world##+js(set-constant, canRunAds, true)
 @@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$domain=toyoheadquarters.com
 ||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$script,redirect=googlesyndication_adsbygoogle.js,important,domain=toyoheadquarters.com
 minecraftraffle.com##+js(abort-current-script, awm, window.location)
-check-plagiarism.com#@#.ad-placeholder:not(#filter_ads_by_classname):not(#detect_ad_empire):not(#detect):not(.adsbox)
+check-plagiarism.com#@#.ad-placeholder:not(#detect, #detect_ad_empire, #filter_ads_by_classname, .adsbox)
 check-plagiarism.com##body #detect[class]:style(display: block !important;)
 check-plagiarism.com##+js(set-constant, google_jobrunner, noopFunc)
 ||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$script,redirect=googlesyndication_adsbygoogle.js,domain=check-plagiarism.com
@@ -11935,7 +12210,6 @@ offidocs.com##body > div[style*="text-align: center; z-index: 90000;"]
 @@||houstonpress.com/js_cache/ads.js
 @@||imasdk.googleapis.com/js/sdkloader/ima3.js$domain=ditchthecarbs.com
 @@||phoenixnewtimes.com/js_cache/ads.js^
-surfline.com#@#.ad-box:not(#ad-banner):not(:empty)
 @@||cdn-surfline.com/quiver/*/scripts/$domain=surfline.com
 thememypc.net##.ABD_display_adblock:style(display: none!important;)
 thememypc.net##.ABD_display_noadblock:style(display: block!important;)
@@ -13381,6 +13655,9 @@ mob.hr###billboard_ad_container
 mob.hr##.side_banner
 ||mob.hr/blog/wp-content/uploads/noviupload/NOA-E1-BANNER
 ||mob.hr^*-300x250.
+||titulky.com/myban
+titulky.com##div[id^="head_"]:has(> div[id^="head_"][style]:only-child)
+titulky.com#@#+js(set, xmxalr, )
 pluska.sk###main-content > div.wrapper-padding:has(> div[style*="flex-grow:"] > div[id^="main-advertisement-wrapper"])
 pluska.sk##div[style*="flex-grow:"]:has(> div[id^="main-advertisement-wrapper"])
 startitup.sk##div[id*="taboola"]
@@ -15110,9 +15387,9 @@ ncore.cc##.banner
 ncore.cc#@#.text-ad-links
 mbl.is##body > main#allt:style(margin-top: 0 !important;)
 airtelxstream.in##.vdo-player__wrapper:style(display: block !important;)
-zeenews.com,zee24taas.com##div[class$="ads_box_300_250"]
-zeenews.com,zee24taas.com##div[class*="_topBanner"]
-zeenews.com,zee24taas.com##div[class$="_adsRow"]
+zeenewspunjabi.com,zeenewsodia.com,zeenewskannada.com,zeenewstelugu.com,zee24kalak.in,zeenewstamil.com,zee24ghanta.com,zeenews.com,zee24taas.com##div[class$="ads_box_300_250"]
+zeenewspunjabi.com,zeenewsodia.com,zeenewskannada.com,zeenewstelugu.com,zee24kalak.in,zeenewstamil.com,zee24ghanta.com,zeenews.com,zee24taas.com##div[class*="_topBanner"]
+zeenewspunjabi.com,zeenewsodia.com,zeenewskannada.com,zeenewstelugu.com,zee24kalak.in,zeenewstamil.com,zee24ghanta.com,zeenews.com,zee24taas.com##div[class$="_adsRow"]
 economictimes.com##.atf-wrapper
 iamgujarat.com##.top-atf-wrapper
 economictimes.com,samayam.com,indiatimes.com,vijaykarnataka.com,maharashtratimes.com##.alaskamasthead
@@ -21525,7 +21802,7 @@ primevideo.com##+js(json-prune, cuepointPlaylist vodPlaybackUrls.result.playback
 ||amazon.dev/getAds
 ||amazon.com/cdp/getVideoAds
 /GetPlaybackResources?$xhr,removeparam=deviceAdInsertionTypeOverride,domain=amazon.com|amazon.co.jp|amazon.de|amazon.co.uk|primevideo.com
-frstream.life,7reels.cc,luluvido.com,vidsrc.sh,broodingmovies.com,moviesapi.to,hdtoday24.at,moviesapi.vip,fmovies.pw,ryuugames.com,kagane.to,popcornmovies.ac,moviesapi.*,animeunity.so,flixzy.online,vaplayer.ru,vidsrcme.ru,player.videasy.*,videasy.to,soap2night.site,streamimdb.ru,airflix1.com,8tsu.net,b9good.org,b9dm.org,9tsu.vip,5mio.org,mov2day.xyz,3xyaoi.com,vidsonic.net,twkan.com,insurance.tempatwisata.pro,vsembed.ru,moviego.watch,ythd.org,vidup.to,screenfetch.xyz,movies2watch.tv,totalsportek777.com,hdtoday.gg,movies4us.co,vidfast.vc,vidora.stream,seriesonline.sx,lodynet.*,watchseries.pe,movieshdwatch.to,himovies.bz,zoechip.*,flixhq.to,flixhd.*,cineb.*,musichq.cc,gomovies.*,hurawatch.cc,theflixertv.to##+js(abort-current-script, addEventListener, HTMLAllCollection)
+luplaylu.com,frstream.life,7reels.cc,luluvido.com,vidsrc.sh,broodingmovies.com,moviesapi.to,hdtoday24.at,moviesapi.vip,fmovies.pw,ryuugames.com,kagane.to,popcornmovies.ac,moviesapi.*,animeunity.so,flixzy.online,vaplayer.ru,vidsrcme.ru,player.videasy.*,videasy.to,soap2night.site,streamimdb.ru,airflix1.com,8tsu.net,b9good.org,b9dm.org,9tsu.vip,5mio.org,mov2day.xyz,3xyaoi.com,vidsonic.net,twkan.com,insurance.tempatwisata.pro,vsembed.ru,moviego.watch,ythd.org,vidup.to,screenfetch.xyz,movies2watch.tv,totalsportek777.com,hdtoday.gg,movies4us.co,vidfast.vc,vidora.stream,seriesonline.sx,lodynet.*,watchseries.pe,movieshdwatch.to,himovies.bz,zoechip.*,flixhq.to,flixhd.*,cineb.*,musichq.cc,gomovies.*,hurawatch.cc,theflixertv.to##+js(abort-current-script, addEventListener, HTMLAllCollection)
 toonily.com,movies2watch.tv,rawkuma.net##+js(abort-current-script, document.createElement, DOMTokenList:)
 watch-series.cc,33sk.tv##+js(abort-current-script, decodeURIComponent, zfgloaded)
 uqload.*,luluvdo.com,javball.com,mydesi.click,lulu0.ovh,asianporn.li,familyporn.tv,desihub.org,simpcity.cr,kissjav.com,rule34.world,darkino.online,allfansleak.net,getlec.blogspot.com##+js(abort-on-property-read, zfgloadedpopup)
@@ -22377,7 +22654,7 @@ sonixgvn.net##+js(addEventListener-defuser, PN_BEFORE_CREATE, ][)
 files.im##+js(json-prune, *, ppuClicks)
 strikeout.nu##+js(json-prune, *.*, *.clk)
 ontiva.com##+js(no-window-open-if)
-juliaeachsomeone.com,claireguessthousand.com,rebeccasciencestreet.com,nicholasbreakplan.com,benjaminreducecommunity.com,maryspecialwatch.com,brittanyaheadnew.com,charlessheimprove.com,richardquestionbuilding.com,timmaybealready.com,charlestoughrace.com,ianrequireadult.com,marissasharecareer.com,jessicaclearout.com,nlcosplay.com,jefferycontrolmodel.com,dianaavoidthey.com,lancewhosedifficult.com,lauradaydo.com,crystaltreatmenteast.com,hentaianimezone.com,cdn1.site,walterprettytheir.com,christopheruntilpoint.com,doujinantena.net,kimochi.info,sxyprn.net,sxyprn.com,mikaylaarealike.com,lukesitturn.com,jilliandescribecompany.com,kellywhatcould.com,johnalwayssame.com,mariatheserepublican.com,jonathansociallike.com,diananatureforeign.com,sarahnewspaperbeat.com,richardsignfish.com,jennifercertaindevelopment.com,nathanfromsubject.com,adrianmissionminute.com,kristiesoundsimply.com##+js(abort-current-script, WebAssembly, atob)
+allisonargueworker.com,claireguessthousand.com,rebeccasciencestreet.com,nicholasbreakplan.com,benjaminreducecommunity.com,maryspecialwatch.com,brittanyaheadnew.com,charlessheimprove.com,richardquestionbuilding.com,timmaybealready.com,charlestoughrace.com,ianrequireadult.com,marissasharecareer.com,jessicaclearout.com,nlcosplay.com,jefferycontrolmodel.com,dianaavoidthey.com,lancewhosedifficult.com,lauradaydo.com,crystaltreatmenteast.com,hentaianimezone.com,cdn1.site,walterprettytheir.com,christopheruntilpoint.com,doujinantena.net,kimochi.info,sxyprn.net,sxyprn.com,mikaylaarealike.com,lukesitturn.com,jilliandescribecompany.com,kellywhatcould.com,johnalwayssame.com,mariatheserepublican.com,jonathansociallike.com,diananatureforeign.com,sarahnewspaperbeat.com,richardsignfish.com,jennifercertaindevelopment.com,nathanfromsubject.com,adrianmissionminute.com,kristiesoundsimply.com##+js(abort-current-script, WebAssembly, atob)
 mysexgamer.com##+js(no-setTimeout-if, window.location.href = "/out.php")
 xpornzo.com##+js(abort-on-property-read, iamout)
 lesboluvin.com##+js(abort-on-property-read, iamout)
@@ -24000,6 +24277,8 @@ gearspace.com,gleaks.pro,vi-control.net,nullforums.net,landyzone.co.uk,nullcave.
 $subdocument,3p,denyallow=disqus.com,domain=love4u.net
 $image,3p,denyallow=googleapis.com,domain=vipbox1.org
 ||linksconsole.com/ad-system/
+wionews.com##div[class*="adsBlock"]
+graziamagazine.com##div[data-actirise-slot]:not(#style_important)
 portwatch-vi.xyz##.hero-copy > div:has(> div > a[rel~="sponsored"])
 portwatch-vi.xyz##main > section.wrap:has(> div a[rel~="sponsored"])
 komonews.com##div[class^="UserCommenting_commentingAd"]
@@ -28831,7 +29110,7 @@ ultrahqporn.com##.grid-cols-1 > a.group ~ a[href="https://ultrahqporn.com"]
 ultrahqporn.com##footer div.flex:has(> div.border > div > script[src^="https://a.magsrv.com/"])
 ||i.ibb.co/*.gif|$domain=ultrahqporn.com
 ||ultrahqporn.com/backend/files/ads/
-fandango.com,ogfap.com##.ad-placement
+zeebharat.com,fandango.com,ogfap.com##.ad-placement
 ososedki.com###masonry > div.thumbs:has(> center > noindex > div[style^="min-height:"])
 ososedki.com##.grid-more > div.thumbs-more:has(> center > noindex > div[style^="min-height:"])
 classace.io##div[class^="GoogleInArticleAdsenseContainer"]
@@ -47091,7 +47370,7 @@ gumtree.co.za#@#.menu-ads
 @@||tn.voyeurhit.com^$domain=voyeurhit.tube
 iphoneincanada.ca#@#a[href^="https://click.linksynergy.com/fs-bin/"]
 @@||cgchannel.com/wp-content/uploads/*_Advertorial_*.jpg
-instagram.com#@#article[class] > div[class]:has(span:contains(/Anzeige|Gesponsert|Sponsored|Geborg|Sponzorováno|Sponsoreret|Χορηγούμενη|Publicidad|Sponsoroitu|Sponsorisé|Bersponsor|Sponsorizzato|広告|광고|Ditaja|Sponset|Gesponsord|Sponsorowane|Patrocinado|Реклама|Sponsrad|ได้รับการสนับสนุน|May Sponsor|Sponsorlu|赞助内容|贊助|প্রযোজিত|પ્રાયોજિત|स्पॉन्सर्ड|Sponzorirano|ಪ್ರಾಯೋಜಿತ|സ്‌പോൺസർ ചെയ്‌തത്|पुरस्‍कृत|प्रायोजित|ਪ੍ਰਾਯੋਜਿਤ|මුදල් ගෙවා ප්‍රචාරය කරන ලදි|Sponzorované|விளம்பரதாரர்கள்|స్పాన్సర్ చేసింది|Được tài trợ|Спонсорирано|Commandité|Sponsorizat|Спонзорисано/))
+instagram.com#@#article[class] > div[class]:has(span:contains(/Anzeige|Gesponsert|Sponsored|Geborg|Sponzorováno|Sponsoreret|Χορηγούμενη|Publicidad|Sponsoroitu|Sponsorisé|Bersponsor|Sponsorizzato|広告|광고|Ditaja|Sponset|Gesponsord|Sponsorowane|Patrocinado|Реклама|Sponsrad|ได้รับการสนับสนุน|May Sponsor|Sponsorlu|赞助内容|贊助|প্রযোজিত|પ્રાયોજિત|स्पॉन्सर्ड|Sponzorirano|ಪ್ರಾಯೋಜಿತ|സ്‌പോൺസർ ചെയ്‌തത്|पुरस्‍क���त|प्रायोजित|ਪ੍ਰਾਯੋਜਿਤ|මුදල් ගෙවා ප්‍රචාරය කරන ලදි|Sponzorované|விளம்பரதாரர்கள்|స్పాన్సర్ చేసింది|Được tài trợ|Спонсорирано|Commandité|Sponsorizat|Спонзорисано/))
 instagram.com#@#article[role="presentation"] > div[style]:has(span:contains(/Anzeige|Gesponsert|Sponsored|Geborg|Sponzorováno|Sponsoreret|Χορηγούμενη|Publicidad|Sponsoroitu|Sponsorisé|Bersponsor|Sponsorizzato|広告|광고|Ditaja|Sponset|Gesponsord|Sponsorowane|Patrocinado|Реклама|Sponsrad|ได้รับการสนับสนุน|May Sponsor|Sponsorlu|赞助内容|贊助|প্রযোজিত|પ્રાયોજિત|स्पॉन्सर्ड|Sponzorirano|ಪ್ರಾಯೋಜಿತ|സ്‌പോൺസർ ചെയ്‌തത്|पुरस्‍कृत|प्रायोजित|ਪ੍ਰਾਯੋਜਿਤ|මුදල් ගෙවා ප්‍රචාරය කරන ලදි|Sponzorované|விளம்பரதாரர்கள்|స్పాన్సర్ చేసింది|Được tài trợ|Спонсорирано|Commandité|Sponsorizat|Спонзорисано/))
 instagram.com#@#div[style="max-height: inherit; max-width: inherit;"]:has(span:contains(Paid partnership with ))
 @@||nakanohito.jp^*/bi.js$domain=myna.go.jp
@@ -50354,6 +50633,7 @@ azclick.jp,tubefilter.com#@##topAd
 analogplanet.com,hifichoice.com,hifinews.com,homecinemachoice.com,shutterbug.com,soundandvision.com,stereophile.com#@##topbannerad
 gamingcools.com#@#.Adsense
 flightview.com#@#.ad-160-600
+job.inshokuten.com,netmile.co.jp#@#.ad-area:not(.ad-box, .text-ad)
 kincho.co.jp,niji-gazo.com,videosad.net#@#.ad-block
 ikkaku.net#@#.ad-bottom
 dbook.docomo.ne.jp,dmagazine.docomo.ne.jp#@#.ad-button
@@ -50631,26 +50911,16 @@ spoilertv.com#@##adsensewide
 lagruyere.ch#@##adv-top
 embed.wcostream.com#@#.ad-unit
 browsershots.org#@#.advert_area
-||auvjlnmqowfxn.site^
-||cswzdujrpvyra.site^
 ||demand.supply^$script
-||doibyspdqlbmd.online^
 ||fl.corniercuffed.qpon^
-||futureus.com^
-||ghpbfcqztyzpw.site^
-||hgfosqroovvpw.website^
+||gmogqypfiyrtv.space^
 ||macro.adnami.io^
-||messyadvance.com^
-||mushyyoung.com^
-||objnrhfizzfkf.space^
-||onetouch4.com^
 ||paid.outbrain.com^
 ||record.betzillopartners.com^
 ||record.thepokiespartners.com^
-||torupypxhtrci.space^
-||wayfarerniece.com^
+||undrawsastral.cyou^
 ||wpnrtnmrewunrtok.xyz^
-||xumzkveupjame.site^
+||xulbpebhgqnku.space^
 ||0i0i0i0.com^$document
 ||1asb.com^$document
 ||2bestoffer.com^$document
@@ -54193,7 +54463,6 @@ browsershots.org#@#.advert_area
 ||rudderwebmy.com^$popup
 ||runtnc.net^$popup
 ||rvetreyu.net^$popup
-||s.id^$popup
 ||s0cool.net^$popup
 ||s20dh7e9dh.com^$popup
 ||s3g6.com^$popup
@@ -56563,6 +56832,7 @@ $3p,xhr,domain=mega4upload.net
 ||mediaupdate.co.za/banner/
 ||megaup.net/sw.js
 ||mictests.com/myshowroom/view.php$subdocument
+||minecraftskins.com/s/adag/
 ||mobilesyrup.com/RgPSN0siEWzj.js
 ||moflix-stream.click/ad?
 ||mojeek.com/search?*fmt=jsad
@@ -59443,6 +59713,7 @@ syfy.com##.ad-block--midbanner
 issuu.com##.ad-block--wide
 sciencenews.org##.ad-block__mq-wrapper
 slashdot.org##.ad-blocked-newsletter
+idropnews.com##.ad-box
 am5.com##.ad-box-pc-3
 am5.com##.ad-box-right-pc-1
 diffchecker.com##.ad-box_container__q9Jhx
@@ -60653,7 +60924,7 @@ thejournal-news.net##.container.lightblue
 jokersupdates.com##.container_contentrightspan
 worldscreen.com##.contains-sticky-video
 pastebin.com##.content > [style^="padding-bottom:"]
-amateurphotographer.com,sherwood.news##.content-ad
+amateurphotographer.com,liquipedia.net,sherwood.news##.content-ad
 receive-sms.cc##.content-adsense
 floridasportsman.com##.content-banner-section
 crmbuyer.com,ectnews.com,technewsworld.com##.content-block-slinks
@@ -61125,6 +61396,7 @@ flyingmag.com##.flyin-before-content
 flyingmag.com##.flyin-target
 golinuxcloud.com##.flying-carpet
 momjunction.com,stylecraze.com##.flying-carpet-wrapper
+liquipedia.net##.fo-nttax-infobox-adbox
 emergencyemail.org,out.com##.footer
 allthatsinteresting.com,scientificamerican.com##.footer-banner
 wst.tv##.footer-logos
@@ -64769,7 +65041,6 @@ informer.com##div[align="center"][style="margin:10px"]
 yandex.com##div[aria-label="Ad"]
 lifehacker.com##div[aria-label="Products List"]
 videocardz.com##div[aria-label="Shop"]
-copilot.com,copilot.microsoft.com##div[aria-live="polite"][aria-atomic="true"]:has(span[data-ad-part="title"])
 imginn.com##div[class$="-money"]
 tribuna.com##div[class$="_ads-container"]
 azuremagazine.com##div[class$="azoa"]
@@ -64949,6 +65220,7 @@ twitter.com,x.com##div[data-testid="cellInnerDiv"] > div > div[class] > div[clas
 twitter.com,x.com##div[data-testid="cellInnerDiv"] a[aria-label="Follow the action"]
 qwant.com##div[data-testid="heroTiles"]
 qwant.com##div[data-testid="homeTrendsContainer"] a[href^="https://api.qwant.com/v3/r/?u="]
+copilot.com,copilot.microsoft.com##div[data-testid="lastChatMessage"] + div[aria-live="polite"][aria-atomic="true"]
 qwant.com##div[data-testid="pam.container"]
 g2a.com##div[data-testid="placement"]
 lowes.com##div[data-testid="playwright-gam-carousel-banner"]
@@ -65107,6 +65379,7 @@ realpython.com##div[style^="display:block;position:relative;"]
 elitepvpers.com##div[style^="font-size:11px;"]
 drudgereport.com##div[style^="height: 250px;"]
 crazygames.com##div[style^="height: 90px;"]
+pixiv.net##div[style^="height: calc"][style$="max-height: 345px;"]
 apkdone.com,crazygames.com,english-hindi.net,livesoccertv.com,malaysiakini.com,sporticos.com##div[style^="height:250px"]
 titantv.com##div[style^="height:265px;"]
 marketbeat.com##div[style^="height:270px;width:100%;"]
@@ -65730,7 +66003,8 @@ x.com##[id^="urt"] > ul > li:has([target="_blank"][href*="?twclid="])
 x.com##[id^="urt"] > ul > li[data-index]:has(.x-link+button [href="#icon-more-dots-hor"])
 kayak.com##[role="button"]:has([class*="ad-marking"])
 staples.com##[role="complementary"] #observer-id-temp:has(> #SKU_FeaturedProductCarousel)
-pinterest.com##[role="listitem"]:has(.box_k[class^="box_k margin"] + .Flex_w .box_k[class^="box_k margin"] > .Flex_w > .FlexItem_w + .FlexItem_w):not(:has([href*="/pin/"]))
+pinterest.com##[role="listitem"]:has(.box_k.marginBottom50_1u > .Flex_w + .Flex_w):not(:has([href*="/pin/"]))
+pinterest.com##[role="listitem"]:has(.box_k.marginTop0_1u + .box_k.marginTop100_1u):not(:has([href*="/pin/"]))
 mail.aol.com##[role="presentation"]:has(> div[data-ad-row-id])
 kayak.com##[role="tab"]:has([class*="sponsored"])
 pixiv.net##[span="1"]:has(> div > div > div[style="display: block; width: 100%; height: 434px;"])
@@ -65870,7 +66144,7 @@ noon.com##div[id^="v-sensor-component-"]:has(> div[class*="_dynamicBannerWrapper
 noon.com##div[id^="v-sensor-component-"]:has(> div[class*="_labelContainer_"])
 truthsocial.com##div[item="[object Object]"]:has(path[d="M17 7l-10 10"])
 truthsocial.com##div[item="[object Object]"]:has(path[d="M9.83333 1.83398H16.5M16.5 1.83398V8.50065M16.5 1.83398L9.83333 8.50065L6.5 5.16732L1.5 10.1673"])
-outlook.live.com##div[role="complementary"][data-skip-link-name][id] div[id*="-"]:has(> div:not([class]) > div[class] img[src$="/images/ads-olk-icon.png"])
+outlook.live.com##div[role="complementary"][data-skip-link-name][id] div[id*="-"]:has(> div:not([class]) > div[class] img[src*="/images/ads-olk-"])
 facebook.com,facebookwkhpilnemxj7asaniu7vnjjbiltxjqhye3mhbshg7kx5tfyd.onion##div[style="max-width: 390px; min-width: 190px;"]:has(a[href^="/ads/"])
 flipkart.com##div[style="max-width:1200px;width:100%"]:has(source[srcset^="https://rukminim1.flixcart.com/fk-p-flap/1570/520/image/eb2033142a4a8eab.png"])
 thisday.app##div[style="min-height: 340px;"]:has(div.ad)
@@ -70074,7 +70348,6 @@ context.reverso.net##.more-examples-message
 context.reverso.net##.rca-no-ads-mobile
 xmegadrive.com##iframe[src^="https://n2.clips4sale.com/a/"]
 elchorrillero.com##.card2:has(> .cardBody2 > a[href^="https://static.elchorrillero.com/clk/"] img)
-matomeantena.com##li:has(a[href^="https://adhub.porcino-kinoko.workers.dev/"])
 ntv.co.jp###ntv_setAD_SP_300_250
 onejailbreak.com##div.post > div.mt-3:has(> ins.adsbygoogle)
 eonline.com##.photo-items__interstitial-ad-content
@@ -70712,7 +70985,6 @@ heraldodemexico.com.mx##.zona:has(> .add-div.banner)
 misatopi.com##.entry-list:has(> li > a[href^="https://px.a8.net"])
 misatopi.com##.etc-entry-link > h1:has(+ ul.entry-list > li > a[href^="https://px.a8.net"])
 misatopi.com##.add320100
-matomeantena.com##.list-group-item:has(> div.uniquest-widget)
 kum.com##.under_video_mobile_ad
 miohentai.com##.lazy-mobile-ad-container
 clarin.com###headerId > .container-sticky:style(top: 0 !important;)
@@ -71782,7 +72054,6 @@ city.tsuyama.lg.jp##.mb20 > .pos_ac
 vedomosti.ru##.page-banner
 yamagata-np.jp##.ad_mobile_area
 alpin.de##.ad-stickyfooter
-home.kingsoft.jp##div[id$="_ad"][style]
 happy-travel.jp##main div[class]:has(> div[id^="div-gpt-"]:only-child)
 otzovik.com##body .ypluss16_age
 otzovik.com##body [class*="16_plusage"]
@@ -76266,7 +76537,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ~diary.ru##a[href^="http://www.liveinternet.ru/stat/"]
 ~yandex.by,~yandex.com,~yandex.kz,~yandex.ru##a[href^="https://metrika.yandex.ru/stat/"]
 ||i.snssdk.com^$domain=~i.snssdk.com
-||stats.crustat.com^
 ||adcanvas.com^$3p
 ||download.gameanalytics.com^
 ||api.rudderstack.com^
@@ -79144,8 +79414,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||pl01.owen.prolitteris.ch^
 ||test-tns-no.tns-cs.net^
 ||a8.net^$3p
-||info.ibamolecular.com^
-||info.filesanywhere.com^
 ||info.mercent.com^
 ||marketing.bluekai.com^
 ||marketing.mgage.com^
@@ -79157,21 +79425,23 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||metrics.looksmart.com^
 ||metrics.multiview.com^
 ||data.email.tangerine.ca^
+||lp.msg.banksa.com.au^
 ||mbox3.offermatica.com^
 ||mbox3e.offermatica.com^
 ||mbox4e.offermatica.com^
 ||mbox6.offermatica.com^
-||metrics.foodnavigator.com^
 ||metrics.reedbusiness.net^
 ||target.microsoft.com^
 ||atinternet.com^$3p
 ||xiti.com^$3p
 ||commandersact.com^$3p
-||nvykxp.mystays.com^
+||eifeou.pandahall.com^
+||fizopp.duluthtrading.com^
+||tivwrr.everglades-edu.info^
 ||trkpzz.interworksmedia.co.kr^
 ||dataunlocker.com^$3p
 ||cl3ywestv3b5.ru.themoneytizer.com^
-||ogdez.beauty-heroes.com^
+||wvkgl.pcscoins.com^
 ||ensighten.com^$3p
 ||analytics.ensighten.com^
 ||data.privacy.ensighten.com^
@@ -79185,6 +79455,7 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||eulerian.net^$3p
 ||dila.ent.et-gv.fr^
 ||etracker.com^$3p
+||kkanalytics.veravis.de^
 ||goatcounter.com^$3p
 ||daraz.com^$3p
 ||-084-gls-223-www-9-k-0brasil.net.daraz.com^
@@ -79216,31 +79487,30 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||pool4.ioam.de^
 ||pool5.ioam.de^
 ||track.st.dbfocus.jp^
-||trck.ricoh.de^
 ||1to1dialogue.thunderhead.com^
 ||sw.broadcom.com^
 ||trck.bestonlinecasino.club^
 ||two.betterdomino.com^
+||ck.matratzen-nach-mass.de^
 ||cloud.conversion.pl^
+||garn.garnspecialisten.se^
 ||load.gtm.hurra.com^
 ||load.sgtm.reseller.bannerheld.de^
 ||load.sgtm.tennis-point.de^
-||data.escapes.ca^
-||ggl.vintage-univers.com^
-||gtm.marjosports.com.br^
-||gtm.popyn.com^
+||sgtm.echome.it^
+||capi.darrenhardy.com^
+||load.api.criptosene.com.br^
+||load.server.projuridicoweb.com^
 ||load.sgtm.joga.dk^
-||load.ss.alberenz.com^
 ||load.sst.colemanfurniture.com^
+||load.stp.sgtautotransport.com^
 ||metrics.ezmob.com^
-||sgtm-militar.qualtreino.com^
-||sgtm.prestigejoias.com^
+||server.grammoshad.com^
+||sgtm.ecoenclose.com^
 ||sgtm.richads.com^
-||ssgtm.das-handelsregisterauszugportal.de^
+||sst.themoneycouncil.com^
 ||stape.clickguard.com^
 ||stape.matsato.com^
-||trc.fitimins.com^
-||ucjmncxp.nordisklaan.no^
 ||webtrekk.com^$3p
 ||webtrekk-asia.net^$3p
 ||webtrekk-us.net^$3p
@@ -79320,7 +79590,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||m.addthisedge.com^
 ||magnetrack.klangoo.com^
 ||marketing.net.brillen.de^
-||marketinghub.zoho.eu^
 ||monitor-targeting-failures.sqrt-5041.de^
 ||n4p-rus.redtram.com^
 ||ng.virgul.com^
@@ -155873,353 +156142,3 @@ email.doddrell.com$image
 email.dodgechryslerjeepramofwinterhaven.purecarstam.com$image
 email.dodgek12gaus.myenotice.com$image
 email.dododigital.agency$image
-email.dodosaurus.fr$image
-email.dodson.localhomeslist.com$image
-email.doe1.org$image
-email.doeat.inclusivestaffingnd.com$image
-email.doegelsoftware.de$image
-email.doen-r.nl$image
-email.doener-lampertheim.de$image
-email.doenonprofit.net$image
-email.doesyourbrandresonate.com$image
-email.doetaylor.com$image
-email.doette.com$image
-email.doevendans.personeelbv.com$image
-email.dofaisolutions.com$image
-email.dofavorservice.com$image
-email.doffininvestments.com$image
-email.dofollow.com$image
-email.dofollow.io$image
-email.dog.cafe$image
-email.dogadamycie.pl$image
-email.dogaggressiontrainingguide.com$image
-email.doganyayinlari.cloudoffix.com$image
-email.dogbarkery.ca$image
-email.dogcatstar.com$image
-email.dogcopilot.org$image
-email.dogdaysareover.creatorconnect.me$image
-email.dogeinternational.it$image
-email.dogfish.gr$image
-email.doggousa.caninepro.io$image
-email.doggtreats.com$image
-email.dogmamaacademy.com$image
-email.dogodki.odbojka.si$image
-email.dogovor24.kz$image
-email.dogownerssummit.com$image
-email.dogprosender.com$image
-email.dogrobes.co.uk$image
-email.dogs.royvon.co.uk$image
-email.dogs.state48paws.org$image
-email.dogstardaily.com$image
-email.dogswearclothes.com$image
-email.dogswigglesandgrins.com$image
-email.dogtoothbar.com$image
-email.dogtopia.trafficoxygen.com$image
-email.dogtowncollectibles.com$image
-email.dogtraining.unleashedmarketing.co$image
-email.dogtrekking.be$image
-email.dogwashmail.dogwashvdo.com$image
-email.dogz.no$image
-email.dohacollegecom.myenotice.com$image
-email.dohafestivalcity.com$image
-email.doherty.safemsgs.com$image
-email.dohertysearchpartners.com$image
-email.dohmedevelopments.tradegrowthsystems.com$image
-email.dohs.co.uk$image
-email.doinat.email.zency.dk$image
-email.doingenglish.com$image
-email.doinmotors.appzoi.com$image
-email.doit.com$image
-email.doit.wisc.edu$image
-email.doitcenterdominica.org$image
-email.doitdigitalwithcristi.com$image
-email.doitdns.net$image
-email.doitfitness.biz$image
-email.doitonestep.com$image
-email.doitong.com$image
-email.doitrightsportandfitness.thrivecoach.email$image
-email.doitrightsportandfitnesssolutions.thrivecoach.email$image
-email.dojichart.com$image
-email.dojo.candomartialarts.co.uk$image
-email.dojo.paymentcardservices.co.uk$image
-email.dojov.playmetrics.com$image
-email.dojrzalerandkowanie.com$image
-email.dok-leipzig.de$image
-email.doka.pflegekraft-bewerbung.de$image
-email.dokever.eventsoft.fr$image
-email.dokirex.hu$image
-email.dokodemo.world$image
-email.dokomaga.dokodemo.world$image
-email.doktor.se$image
-email.doktoro.com.mx$image
-email.dokumentera.se$image
-email.dolanchiropractic.thechiropromo.com$image
-email.dolardolar.com$image
-email.dolbowseniorsolutions.ampbrokers.com$image
-email.dolcanhomes.com$image
-email.dolcestetica.estetica-marketing.it$image
-email.dold-sohne.ru$image
-email.dolderinfra.personeelbv.com$image
-email.dolforums.com.au$image
-email.dollars4houses.biz$image
-email.dollars4houses.com$image
-email.dollarsandsense.myproductstore.net$image
-email.dollarsforfollowers.com$image
-email.dollarteam.jp$image
-email.dollarteam.store$image
-email.dollarteams.com$image
-email.dollsclothes-emilyrose.com$image
-email.dollsville.com$image
-email.dolly.gg$image
-email.dollyalfante.online$image
-email.dolmacup.ae$image
-email.dolor.us$image
-email.dolores.lcqv-mail.com$image
-email.dolphin-browser.com$image
-email.dolphin-hellas.gr$image
-email.dolphinquayapartments.com.au$image
-email.dolphins.playmetrics.com$image
-email.dom-x-capital.com$image
-email.dom.community$image
-email.dom.movidesk.com$image
-email.doma.com$image
-email.doma.martialartspromos.com$image
-email.domain.mymarketspulse.com$image
-email.domain.nissanoftustin.com$image
-email.domainanurag2.dentistsnear.me$image
-email.domainanurag3.postalmatic.com$image
-email.domainbulk.anker.com$image
-email.domainbulk.ankermake.com$image
-email.domaincabinets.com$image
-email.domaincatcher.co.uk$image
-email.domainconfig1.go-highlevel.in$image
-email.domainconfig2.go-highlevel.in$image
-email.domaindesgnr.com$image
-email.domaindokan.com$image
-email.domainersuite.com$image
-email.domaines-piron.fr$image
-email.domainesia.com$image
-email.domainguard.au$image
-email.domainhotelli.fi$image
-email.domainip.com$image
-email.domainpractice.krizbaring.com$image
-email.domainprotector.com.au$image
-email.domainq.com$image
-email.domainquarantinepolicyrelax.dentistsnear.me$image
-email.domainregistry.com$image
-email.domains.domainq.com$image
-email.domainshop.dns.business$image
-email.domanci.com$image
-email.domande-private.selfmade.university$image
-email.domande-private.selfmadeacademy.it$image
-email.domanipreneed.com$image
-email.domarts.com.mx$image
-email.dombaptist.com$image
-email.dombavaro.com$image
-email.dombosco.br$image
-email.domcandido.com.br$image
-email.domea.dk$image
-email.domeij.se$image
-email.domekoto.com$image
-email.domenehuset.no$image
-email.domenica.domenicaciccone.com$image
-email.domenicacafe.com.br$image
-email.domenichinigroup.com$image
-email.domeq.cz$image
-email.domicilios.callejeroibague.com$image
-email.domicilios.krispy.com.co$image
-email.domidocs.com$image
-email.dominalapaes.cl$image
-email.dominantpresence.info$image
-email.dominate.robjbenson.com$image
-email.dominate.with.primepropertyseo.com$image
-email.dominationlabs.co$image
-email.domingoecom.online$image
-email.domini.com$image
-email.dominic.loadedbikes.co.uk$image
-email.dominic.mih.zone$image
-email.dominicana.elartedevivir.org$image
-email.dominicanacademy.myenotice.com$image
-email.dominiceaston1.productiveagentai.com$image
-email.dominicgz.onydmail.top$image
-email.dominikablonska.systemisedtoscale.app$image
-email.dominikamindenkinek.plansmart.live$image
-email.dominikbetner.com$image
-email.dominio-com.org$image
-email.dominion-program.com$image
-email.dominionchurch.org$image
-email.dominiondesignsmm.com$image
-email.dominionepc.com$image
-email.dominionex.com$image
-email.dominionluxurypools.poolsmatch.com$image
-email.dominionmarkets.com$image
-email.dominiquecliche.vendreproprietes5.com$image
-email.dominiquelamb.com$image
-email.dominiumtaxpartners.com$image
-email.domino-deutschland.de$image
-email.domino-dubai.ae$image
-email.domino-global.com$image
-email.domino-is.net$image
-email.domino-printing.com$image
-email.domino-uk.com$image
-email.domino.com.cn$image
-email.domino.nl$image
-email.domino.queop.com$image
-email.dominoapps.run$image
-email.dominocom.com$image
-email.dominoindia.com$image
-email.dominos.ca$image
-email.dominos.mobihouse.tech$image
-email.dominosemail.smg.com$image
-email.domio.media$image
-email.domiplay.com$image
-email.domiplay.net$image
-email.domirealestate.queop.com$image
-email.domisdabomb.com$image
-email.domkulturyga.sk$image
-email.domperignonrevelations.com$image
-email.domrealsperity1.productiveagentai.com$image
-email.domtrade.net$image
-email.domus.arribalink.com$image
-email.domus.progettopmi.com$image
-email.domvieiraimoveis.com.br$image
-email.domzalec.si$image
-email.don-rick.com$image
-email.don.discoveralaskare.com$image
-email.don.meridian65.pro$image
-email.donacastanha.com.br$image
-email.donald.8020legacy.com$image
-email.donald.truesend.us$image
-email.donald.whittlinggrizzly.net$image
-email.donaldart.com$image
-email.donamottparks.com$image
-email.donapimenta.pt$image
-email.donaselplantivoro.com$image
-email.donat-hello.platiniumcenter.fr$image
-email.donat-mg.platiniumcenter.fr$image
-email.donate.biaks.org$image
-email.donate.bsl.org.au$image
-email.donate.discoverybible.com$image
-email.donate.harvestingshelter.org$image
-email.donate.hesaliveblessingsboutique.com$image
-email.donate.jepnestai.org$image
-email.donate.jesusesluzradio.com$image
-email.donate.lwhome.org$image
-email.donate.onemilliondoors.com$image
-email.donate.rednose.org.au$image
-email.donatenow.objects.ws$image
-email.donation.citc.org.tw$image
-email.donation.pissedconsumer.com$image
-email.donations.adra.org$image
-email.donations.gotwomen.org$image
-email.donations.heartfoundation.org.nz$image
-email.donations.kathymckinstry.com$image
-email.donations.malloryportraits.com$image
-email.donations.mashouston.org$image
-email.donations.nabaclub.org$image
-email.donations.orlandomagic.com$image
-email.donations.votevictorfelix.com$image
-email.donato.lawmail.org$image
-email.donatociardomb.com$image
-email.donatos.com$image
-email.donatosemail.smg.com$image
-email.donbarry.patchsender.com$image
-email.donburk.com$image
-email.doncanino.com$image
-email.doncaster.totsplay.uk$image
-email.dondaves.net$image
-email.donddental.createyourbeautifulsmile.com$image
-email.dondelingerautomotive.car-deals.net$image
-email.dondemanuel.lcqv-mail.com$image
-email.donderiano.lcqv-mail.com$image
-email.dondre.easychoiceinvestments.com$image
-email.donebyoptuno.com$image
-email.donellanailsspa.hayven.me$image
-email.donelsmedia.com$image
-email.donerhorsley.ca$image
-email.donerighthfs.nycrestauranthoods.com$image
-email.donethat.ai$image
-email.donfarrmoving.com$image
-email.donfountain.beverlyhillspublishing.com$image
-email.dongaratouristpark.com.au$image
-email.dongchilive.com$image
-email.donguto.com$image
-email.donhesh.au$image
-email.donielle.aiwithdrconsulting.com$image
-email.donlon.pcsconnect.us$image
-email.donmai.com$image
-email.donna.laptoplivinaffiliate.com$image
-email.donna.petbiznavigator.com$image
-email.donnacode.online$image
-email.donnacriqui.com$image
-email.donnamancauskas.com$image
-email.donnareiners.patchsender.com$image
-email.donnareiners.truesend.us$image
-email.donnaselectrical.com.au$image
-email.donnington-grove.com$image
-email.donnotreply.holographicconsciousness.com$image
-email.donnybrookperformance.gym-email.com$image
-email.donnycatalan.com$image
-email.donnysanchez.com$image
-email.donodalcielo.com$image
-email.donohoeinsurance.com$image
-email.donopleidingen.nl$image
-email.donoralliance.org$image
-email.donordata.net$image
-email.donortix.org$image
-email.donorviewmail.com$image
-email.donot.reply.kznplumbers.com$image
-email.donotreply-aprilia.com$image
-email.donotreply-vespa.com$image
-email.donotreply.360ascension.com$image
-email.donotreply.360ideadigital.com$image
-email.donotreply.academiasolutionsconsulting.com$image
-email.donotreply.academymasteryx.com$image
-email.donotreply.acceleratusmedia.com$image
-email.donotreply.accidentsolutionllc.com$image
-email.donotreply.acct-mgmt.com$image
-email.donotreply.aceinsulation.biz$image
-email.donotreply.afiliame.es$image
-email.donotreply.afineshine.com$image
-email.donotreply.aiadengine.co.za$image
-email.donotreply.allamericanasphaltpaving.com$image
-email.donotreply.allinonemarketing.com$image
-email.donotreply.anez.digital$image
-email.donotreply.apexaiassist.com$image
-email.donotreply.arclineautomation.com$image
-email.donotreply.artoflifecenter.com$image
-email.donotreply.arvianai.com$image
-email.donotreply.ataxilm.com$image
-email.donotreply.attractgrowth.com$image
-email.donotreply.automationgoat.com$image
-email.donotreply.avolatus.com$image
-email.donotreply.awardsandspecialties.com$image
-email.donotreply.backbonelms.io$image
-email.donotreply.barbourcompanies.com$image
-email.donotreply.benefit-bar.com$image
-email.donotreply.blindguyhelena.com$image
-email.donotreply.bluecollarkingmarketing.com$image
-email.donotreply.blueprintrei.com$image
-email.donotreply.brandboostcrm.com$image
-email.donotreply.brassknucklescanada.ca$image
-email.donotreply.bridgeight.com$image
-email.donotreply.business-webseiten.com$image
-email.donotreply.businesssocialite.com$image
-email.donotreply.cashprocess.io$image
-email.donotreply.caudwellmarine.com$image
-email.donotreply.ccartertax.com$image
-email.donotreply.ccbusinessc.info$image
-email.donotreply.charisallure.com$image
-email.donotreply.cleverclicks.us$image
-email.donotreply.clickimprove.com$image
-email.donotreply.clinicsyncpro.xyz$image
-email.donotreply.clixwise.io$image
-email.donotreply.cmmp.us$image
-email.donotreply.coachcrmapp.com$image
-email.donotreply.coppertheory.info$image
-email.donotreply.dayonemethod.co$image
-email.donotreply.dconstructs.co$image
-email.donotreply.demodropcrm.com$image
-email.donotreply.denversrefrigeration.com$image
-email.donotreply.dmv-maids.com$image
-email.donotreply.elevatewithcoachtam.com$image
